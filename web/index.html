@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WareBot AI – warehouse robot planner</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="wordmark">WareBot AI</span>
+    <span class="tagline">Search, local search and constraint satisfaction for warehouse robots</span>
+  </div>
+  <nav class="tabs" role="tablist" aria-label="Modules">
+    <button class="tab" role="tab" id="tabbtn-path" aria-controls="tab-path" aria-selected="true">Path planning</button>
+    <button class="tab" role="tab" id="tabbtn-picking" aria-controls="tab-picking" aria-selected="false" tabindex="-1">Order picking</button>
+    <button class="tab" role="tab" id="tabbtn-schedule" aria-controls="tab-schedule" aria-selected="false" tabindex="-1">Robot scheduling</button>
+    <button class="tab" role="tab" id="tabbtn-about" aria-controls="tab-about" aria-selected="false" tabindex="-1">How it works</button>
+  </nav>
+</header>
+
+<div class="toolbar" id="floorbar">
+  <label class="field inline">Floor plan
+    <select id="layoutKind">
+      <option value="warehouse">Warehouse racks</option>
+      <option value="maze">Maze of corridors</option>
+      <option value="open">Open floor with obstacles</option>
+    </select>
+  </label>
+  <label class="field inline">Size
+    <select id="layoutSize">
+      <option value="small">Small</option>
+      <option value="medium">Medium</option>
+      <option value="large">Large</option>
+    </select>
+  </label>
+  <label class="field inline">Seed <input id="layoutSeed" type="number" min="0" value="7"></label>
+  <button class="btn" id="btnNewFloor">Generate floor</button>
+  <span class="floor-info" id="floorInfo">Connecting to the Python server…</span>
+</div>
+
+<main>
+  <!-- ============================================================ Module 1 -->
+  <section class="tabpanel" id="tab-path" role="tabpanel" aria-labelledby="tabbtn-path">
+    <div class="stage">
+      <div class="canvas-wrap" id="pathWrap">
+        <canvas id="pathCanvas" role="img" aria-label="Warehouse floor plan. Left-click sets the start, right-click sets the goal."></canvas>
+      </div>
+      <div class="legend" id="pathLegend"></div>
+    </div>
+    <aside class="side">
+      <div class="block">
+        <h2>Plan a route</h2>
+        <p class="hint">Left-click the floor to place the robot. Right-click, or Shift-click, to place the goal.</p>
+        <label class="field">Algorithm <select id="pathAlgo"></select></label>
+        <label class="field">Heuristic used by Greedy Best-First and A*
+          <select id="pathHeuristic">
+            <option value="manhattan">Manhattan distance</option>
+            <option value="euclidean">Straight-line distance</option>
+            <option value="zero">None (h = 0)</option>
+          </select>
+        </label>
+        <div class="buttons">
+          <button class="btn primary" id="btnPathAnimate">Animate search</button>
+          <button class="btn" id="btnPathRun">Show result</button>
+          <button class="btn" id="btnPathCompare">Compare all six</button>
+        </div>
+        <label class="field">Animation speed <input type="range" id="pathSpeed" min="1" max="10" value="6"></label>
+        <fieldset class="tools">
+          <legend>Clicking the floor</legend>
+          <label><input type="radio" name="pathTool" value="route" checked> sets start and goal</label>
+          <label><input type="radio" name="pathTool" value="#"> places a rack</label>
+          <label><input type="radio" name="pathTool" value="~"> marks a congestion zone</label>
+          <label><input type="radio" name="pathTool" value="."> clears to floor</label>
+        </fieldset>
+      </div>
+      <div class="block readout" id="pathReadout" aria-live="polite"></div>
+      <div class="block">
+        <h3>Results</h3>
+        <div class="table-wrap"><table id="pathTable"></table></div>
+        <p class="note" id="pathNote">Run an algorithm to see its path cost and how many states it explored.</p>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ============================================================ Module 2 -->
+  <section class="tabpanel" id="tab-picking" role="tabpanel" aria-labelledby="tabbtn-picking" hidden>
+    <div class="stage">
+      <div class="canvas-wrap" id="pickWrap">
+        <canvas id="pickCanvas" role="img" aria-label="Warehouse floor with the pick locations of the current order"></canvas>
+      </div>
+      <div class="legend" id="pickLegend"></div>
+    </div>
+    <aside class="side">
+      <div class="block">
+        <h2>Optimise an order</h2>
+        <p class="hint">The robot leaves the dock D, visits every pick location once and finishes at the packing station P.</p>
+        <div class="row2">
+          <label class="field">Items in the order <input type="number" id="pickK" min="2" max="40" value="10"></label>
+          <label class="field">Order seed <input type="number" id="pickSeed" min="0" value="1"></label>
+        </div>
+        <div class="buttons"><button class="btn" id="btnNewOrder">New order</button></div>
+        <label class="field">Method <select id="pickAlgo"></select></label>
+        <details class="params">
+          <summary>Parameters</summary>
+          <label class="field">Simulated annealing iterations <input type="number" id="saIter" min="100" placeholder="auto: 2000 × items"></label>
+          <label class="field">Cooling rate α (T ← α·T) <input type="number" id="saCooling" min="0.5" max="0.99999" step="0.0001" placeholder="auto"></label>
+          <label class="field">Start temperature <input type="number" id="saTemp" min="0" placeholder="auto: accept 80 % of uphill moves"></label>
+          <label class="field">Restarts for random-restart hill climbing <input type="number" id="rrRestarts" min="1" max="500" value="20"></label>
+          <label class="field">Random seed <input type="number" id="algoSeed" min="0" value="1"></label>
+        </details>
+        <div class="buttons">
+          <button class="btn primary" id="btnPickAnimate">Animate</button>
+          <button class="btn" id="btnPickRun">Optimise</button>
+          <button class="btn" id="btnPickCompare">Compare all</button>
+        </div>
+      </div>
+      <div class="block readout" id="pickReadout" aria-live="polite"></div>
+      <div class="block">
+        <h3>Results</h3>
+        <div class="table-wrap"><table id="pickTable"></table></div>
+        <p class="note" id="pickSequence"></p>
+      </div>
+      <div class="block">
+        <h3 id="pickChartTitle">Route cost during the search</h3>
+        <div class="chart-wrap" id="pickChartWrap" hidden><canvas id="pickChart" role="img" aria-label="Route cost against iteration"></canvas><div class="tooltip" id="pickTip" hidden></div></div>
+        <p class="note" id="pickChartNote">Run a local-search method to see how the route cost falls.</p>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ============================================================ Module 3 -->
+  <section class="tabpanel" id="tab-schedule" role="tabpanel" aria-labelledby="tabbtn-schedule" hidden>
+    <div class="stage">
+      <div class="gantt-head">
+        <h2>Shift plan</h2>
+        <span class="gantt-status" id="ganttStatus"></span>
+      </div>
+      <div class="gantt-wrap"><div class="gantt" id="gantt" role="table" aria-label="Robots by time slot"></div></div>
+      <div class="legend" id="ganttLegend"></div>
+      <h3 class="orders-title">Orders in this shift</h3>
+      <div class="table-wrap orders"><table id="ordersTable"></table></div>
+    </div>
+    <aside class="side">
+      <div class="block">
+        <h2>Schedule the robots</h2>
+        <p class="hint">Every order needs a robot and a start slot. Durations come from the optimised pick routes on the current floor.</p>
+        <div class="row2">
+          <label class="field">Orders <input type="number" id="schedOrders" min="2" max="30" value="14"></label>
+          <label class="field">Robots <input type="number" id="schedRobots" min="1" max="6" value="4"></label>
+        </div>
+        <div class="row2">
+          <label class="field">Constraint tightness
+            <select id="schedDifficulty">
+              <option value="loose">Loose</option>
+              <option value="medium" selected>Medium</option>
+              <option value="tight">Tight</option>
+            </select>
+          </label>
+          <label class="field">Shift seed <input type="number" id="schedSeed" min="0" value="3"></label>
+        </div>
+        <div class="buttons"><button class="btn" id="btnNewShift">New shift</button></div>
+        <label class="field">Solver <select id="schedAlgo"></select></label>
+        <div class="buttons">
+          <button class="btn primary" id="btnSchedAnimate">Animate search</button>
+          <button class="btn" id="btnSchedSolve">Solve</button>
+          <button class="btn" id="btnSchedCompare">Compare all</button>
+        </div>
+      </div>
+      <div class="block readout" id="schedReadout" aria-live="polite"></div>
+      <div class="block">
+        <h3>Constraints in this shift</h3>
+        <dl class="facts" id="schedFacts"></dl>
+      </div>
+      <div class="block">
+        <h3>Results</h3>
+        <div class="table-wrap"><table id="schedTable"></table></div>
+        <p class="note" id="schedNote">Solve the shift to check every constraint.</p>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ============================================================ About -->
+  <section class="tabpanel about" id="tab-about" role="tabpanel" aria-labelledby="tabbtn-about" hidden>
+    <article class="prose">
+      <h2>One warehouse, three AI problems</h2>
+      <p>An order-fulfilment robot has to make three kinds of decision. WareBot AI solves each one with a different family of algorithms from the course, and the layers feed each other: travel distances from the path planner become the costs of the picking problem, and the optimised pick routes become the order durations that the scheduler must fit into the shift.</p>
+      <figure class="pipeline" aria-label="How the three modules connect">
+        <div class="stagebox"><b>Robot scheduling</b><span>which robot, which time slot</span><em>CSP: backtracking, forward checking, AC-3, min-conflicts</em></div>
+        <div class="arrow" aria-hidden="true">uses durations from</div>
+        <div class="stagebox"><b>Order picking</b><span>in which order to visit the shelves</span><em>Local search: hill climbing, simulated annealing; exact A*</em></div>
+        <div class="arrow" aria-hidden="true">uses distances from</div>
+        <div class="stagebox"><b>Path planning</b><span>how to drive between two cells</span><em>Search: BFS, DFS, IDS, UCS, Greedy, A*</em></div>
+      </figure>
+
+      <h3>Path planning as a search problem</h3>
+      <dl class="formulation">
+        <dt>State</dt><dd>the robot's cell (row, column)</dd>
+        <dt>Initial state</dt><dd>the start cell; goal state: the target cell</dd>
+        <dt>Actions</dt><dd>move up, right, down or left into any cell that is not a rack</dd>
+        <dt>Step cost</dt><dd>1 on normal floor, 3 when the move touches a congestion zone</dd>
+        <dt>Heuristic</dt><dd>Manhattan distance |Δrow| + |Δcol|. Every move costs at least 1 and changes the distance by at most 1, so it never overestimates (admissible) and is consistent.</dd>
+      </dl>
+
+      <h3>Order picking as optimisation</h3>
+      <dl class="formulation">
+        <dt>Local search</dt><dd>a state is a complete visiting sequence; neighbours are 2-opt moves that reverse a block of the sequence; the objective is total travel cost from D through every pick to P.</dd>
+        <dt>Exact search</dt><dd>a state is (current location, set of picks visited). The initial state is (D, nothing visited), the goal is (P, everything visited) and each action drives to an unvisited pick. A* uses the heuristic: nearest unvisited pick + minimum spanning tree of the unvisited picks + cheapest link to P.</dd>
+      </dl>
+
+      <h3>Robot scheduling as a constraint satisfaction problem</h3>
+      <dl class="formulation">
+        <dt>Variables</dt><dd>one per order</dd>
+        <dt>Domains</dt><dd>pairs (robot, start slot)</dd>
+        <dt>Unary constraints</dt><dd>robot capacity ≥ order weight; cold-storage orders need a certified robot; start and finish inside the order's time window; no work while the robot is charging</dd>
+        <dt>Binary constraints</dt><dd>one robot cannot do two orders at once; one robot per picking zone at a time; replenishment orders finish before the orders that depend on them; orders of the same customer use the same robot</dd>
+      </dl>
+
+      <h3>Using the dashboard</h3>
+      <ul>
+        <li><b>Generate floor</b> changes the layout for every tab. The seed makes it reproducible.</li>
+        <li>On <b>Path planning</b>, blue cells were expanded and green cells wait in the frontier. Edit the floor with the tools on the right and run the search again.</li>
+        <li>On <b>Order picking</b>, the chart shows the cost of the current and the best route while the method runs. Click a row of the results table to draw that method's route.</li>
+        <li>On <b>Robot scheduling</b>, <b>Animate search</b> replays every assignment and backtrack the solver made. The server re-checks every constraint of the final plan.</li>
+      </ul>
+      <p class="small">Every algorithm runs in Python (package <code>warebot</code>). The browser only draws the results it receives from the local Python server.</p>
+    </article>
+  </section>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

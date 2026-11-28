@@ -1,0 +1,3 @@
+# WareBot AI runs on the Python standard library alone (Python 3.8 or newer).
+# Optional: needed only to draw the charts in benchmark.py
+matplotlib>=3.3

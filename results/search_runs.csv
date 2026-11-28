@@ -1,0 +1,1081 @@
+layout,size,rows,cols,pair,algorithm,status,cost,optimal_cost,cost_ratio,optimal,steps,expanded,generated,max_frontier,time_ms
+warehouse,small,20,32,0,BFS,solved,50.0,38.0,1.31579,0,38,314,323,14,0.9209
+warehouse,small,20,32,0,DFS,solved,228.0,38.0,6.0,0,180,294,359,74,1.1262
+warehouse,small,20,32,0,IDS,solved,50.0,38.0,1.31579,0,38,11175,12284,27,36.0202
+warehouse,small,20,32,0,UCS,solved,38.0,38.0,1.0,1,38,314,324,18,0.7043
+warehouse,small,20,32,0,Greedy Best-First,solved,50.0,38.0,1.31579,0,50,65,102,37,0.1951
+warehouse,small,20,32,0,A*,solved,38.0,38.0,1.0,1,38,81,116,35,0.2294
+warehouse,small,20,32,1,BFS,solved,41.0,29.0,1.41379,0,29,216,228,15,0.3156
+warehouse,small,20,32,1,DFS,solved,157.0,29.0,5.41379,0,115,136,199,65,0.2591
+warehouse,small,20,32,1,IDS,solved,41.0,29.0,1.41379,0,29,5745,6412,23,9.6475
+warehouse,small,20,32,1,UCS,solved,29.0,29.0,1.0,1,29,216,228,15,0.7721
+warehouse,small,20,32,1,Greedy Best-First,solved,43.0,29.0,1.48276,0,31,37,55,18,0.1637
+warehouse,small,20,32,1,A*,solved,29.0,29.0,1.0,1,29,92,116,19,0.4025
+warehouse,small,20,32,2,BFS,solved,23.0,23.0,1.0,1,23,301,313,23,0.579
+warehouse,small,20,32,2,DFS,solved,271.0,23.0,11.78261,0,217,262,340,79,0.9471
+warehouse,small,20,32,2,IDS,solved,23.0,23.0,1.0,1,23,5158,5957,20,9.8259
+warehouse,small,20,32,2,UCS,solved,23.0,23.0,1.0,1,23,259,274,22,0.7249
+warehouse,small,20,32,2,Greedy Best-First,solved,31.0,23.0,1.34783,0,31,33,48,15,0.1275
+warehouse,small,20,32,2,A*,solved,23.0,23.0,1.0,1,23,54,71,17,0.1807
+warehouse,small,20,32,3,BFS,solved,40.0,32.0,1.25,0,28,249,260,15,0.4982
+warehouse,small,20,32,3,DFS,solved,152.0,32.0,4.75,0,104,166,197,31,0.3742
+warehouse,small,20,32,3,IDS,solved,40.0,32.0,1.25,0,28,4451,5035,18,7.0188
+warehouse,small,20,32,3,UCS,solved,32.0,32.0,1.0,1,32,283,296,21,1.23
+warehouse,small,20,32,3,Greedy Best-First,solved,46.0,32.0,1.4375,0,38,40,64,24,0.2142
+warehouse,small,20,32,3,A*,solved,32.0,32.0,1.0,1,32,110,139,24,0.2461
+warehouse,small,20,32,4,BFS,solved,29.0,17.0,1.70588,0,17,155,172,18,0.3543
+warehouse,small,20,32,4,DFS,solved,69.0,17.0,4.05882,0,57,202,222,55,0.4377
+warehouse,small,20,32,4,IDS,solved,29.0,17.0,1.70588,0,17,1039,1273,9,2.1226
+warehouse,small,20,32,4,UCS,solved,17.0,17.0,1.0,1,17,141,157,18,0.2569
+warehouse,small,20,32,4,Greedy Best-First,solved,29.0,17.0,1.70588,0,17,17,24,7,0.042
+warehouse,small,20,32,4,A*,solved,17.0,17.0,1.0,1,17,17,25,8,0.0699
+warehouse,small,20,32,5,BFS,solved,46.0,34.0,1.35294,0,30,269,278,16,0.3526
+warehouse,small,20,32,5,DFS,solved,102.0,34.0,3.0,0,76,85,138,54,0.1766
+warehouse,small,20,32,5,IDS,solved,46.0,34.0,1.35294,0,30,7841,8682,27,17.087
+warehouse,small,20,32,5,UCS,solved,34.0,34.0,1.0,1,30,282,292,16,0.8143
+warehouse,small,20,32,5,Greedy Best-First,solved,46.0,34.0,1.35294,0,30,35,54,19,0.146
+warehouse,small,20,32,5,A*,solved,34.0,34.0,1.0,1,30,109,136,30,0.3933
+warehouse,small,20,32,6,BFS,solved,18.0,18.0,1.0,1,18,227,245,22,0.4567
+warehouse,small,20,32,6,DFS,solved,62.0,18.0,3.44444,0,44,44,79,35,0.141
+warehouse,small,20,32,6,IDS,solved,18.0,18.0,1.0,1,18,1738,2109,11,3.4007
+warehouse,small,20,32,6,UCS,solved,18.0,18.0,1.0,1,18,223,245,28,0.6053
+warehouse,small,20,32,6,Greedy Best-First,solved,18.0,18.0,1.0,1,18,18,32,14,0.0853
+warehouse,small,20,32,6,A*,solved,18.0,18.0,1.0,1,18,18,32,14,0.0906
+warehouse,small,20,32,7,BFS,solved,24.0,24.0,1.0,1,24,176,189,13,0.4904
+warehouse,small,20,32,7,DFS,solved,188.0,24.0,7.83333,0,140,307,359,75,0.8275
+warehouse,small,20,32,7,IDS,solved,24.0,24.0,1.0,1,24,1992,2291,22,6.6484
+warehouse,small,20,32,7,UCS,solved,24.0,24.0,1.0,1,24,161,175,15,1.1697
+warehouse,small,20,32,7,Greedy Best-First,solved,24.0,24.0,1.0,1,24,24,44,20,0.3562
+warehouse,small,20,32,7,A*,solved,24.0,24.0,1.0,1,24,24,44,20,0.1631
+warehouse,small,20,32,8,BFS,solved,38.0,38.0,1.0,1,38,338,345,13,1.0436
+warehouse,small,20,32,8,DFS,solved,252.0,38.0,6.63158,0,202,282,354,74,1.1312
+warehouse,small,20,32,8,IDS,solved,38.0,38.0,1.0,1,38,15418,16821,27,33.5548
+warehouse,small,20,32,8,UCS,solved,38.0,38.0,1.0,1,38,338,346,17,0.7695
+warehouse,small,20,32,8,Greedy Best-First,solved,38.0,38.0,1.0,1,38,47,70,23,0.1092
+warehouse,small,20,32,8,A*,solved,38.0,38.0,1.0,1,38,89,114,23,0.4705
+warehouse,small,20,32,9,BFS,solved,26.0,26.0,1.0,1,20,167,182,15,0.4295
+warehouse,small,20,32,9,DFS,solved,36.0,26.0,1.38462,0,24,24,46,22,0.1208
+warehouse,small,20,32,9,IDS,solved,26.0,26.0,1.0,1,20,2544,2984,19,4.5334
+warehouse,small,20,32,9,UCS,solved,26.0,26.0,1.0,1,20,170,184,15,0.2972
+warehouse,small,20,32,9,Greedy Best-First,solved,26.0,26.0,1.0,1,20,20,46,26,0.0626
+warehouse,small,20,32,9,A*,solved,26.0,26.0,1.0,1,20,22,49,27,0.0633
+warehouse,small,20,32,10,BFS,solved,23.0,23.0,1.0,1,23,239,257,19,0.2621
+warehouse,small,20,32,10,DFS,solved,85.0,23.0,3.69565,0,67,68,117,49,0.1139
+warehouse,small,20,32,10,IDS,solved,23.0,23.0,1.0,1,23,2952,3408,14,5.278
+warehouse,small,20,32,10,UCS,solved,23.0,23.0,1.0,1,23,235,255,21,0.8763
+warehouse,small,20,32,10,Greedy Best-First,solved,25.0,23.0,1.08696,0,25,25,42,17,0.0776
+warehouse,small,20,32,10,A*,solved,23.0,23.0,1.0,1,23,46,57,11,0.1391
+warehouse,small,20,32,11,BFS,solved,31.0,31.0,1.0,1,31,286,298,18,0.7073
+warehouse,small,20,32,11,DFS,solved,147.0,31.0,4.74194,0,105,116,179,63,0.4318
+warehouse,small,20,32,11,IDS,solved,31.0,31.0,1.0,1,31,7367,8204,26,10.0766
+warehouse,small,20,32,11,UCS,solved,31.0,31.0,1.0,1,31,280,293,18,0.7799
+warehouse,small,20,32,11,Greedy Best-First,solved,31.0,31.0,1.0,1,31,38,63,25,0.1654
+warehouse,small,20,32,11,A*,solved,31.0,31.0,1.0,1,31,76,104,25,0.2352
+warehouse,small,20,32,12,BFS,solved,41.0,41.0,1.0,1,41,331,339,15,0.5571
+warehouse,small,20,32,12,DFS,solved,77.0,41.0,1.87805,0,59,59,107,48,0.1651
+warehouse,small,20,32,12,IDS,solved,41.0,41.0,1.0,1,41,14505,15733,32,19.1438
+warehouse,small,20,32,12,UCS,solved,41.0,41.0,1.0,1,41,321,329,15,0.4893
+warehouse,small,20,32,12,Greedy Best-First,solved,41.0,41.0,1.0,1,41,41,66,25,0.0894
+warehouse,small,20,32,12,A*,solved,41.0,41.0,1.0,1,41,62,87,25,0.1258
+warehouse,small,20,32,13,BFS,solved,47.0,35.0,1.34286,0,29,292,301,23,0.3092
+warehouse,small,20,32,13,DFS,solved,213.0,35.0,6.08571,0,167,209,281,73,0.2976
+warehouse,small,20,32,13,IDS,solved,47.0,35.0,1.34286,0,29,6673,7538,18,9.8182
+warehouse,small,20,32,13,UCS,solved,35.0,35.0,1.0,1,29,292,301,20,0.8173
+warehouse,small,20,32,13,Greedy Best-First,solved,47.0,35.0,1.34286,0,29,30,55,25,0.1109
+warehouse,small,20,32,13,A*,solved,35.0,35.0,1.0,1,29,30,56,26,0.1154
+warehouse,small,20,32,14,BFS,solved,54.0,38.0,1.42105,0,38,309,317,14,0.4003
+warehouse,small,20,32,14,DFS,solved,268.0,38.0,7.05263,0,220,276,348,73,0.5566
+warehouse,small,20,32,14,IDS,solved,54.0,38.0,1.42105,0,38,13757,15066,23,21.7419
+warehouse,small,20,32,14,UCS,solved,38.0,38.0,1.0,1,38,309,318,17,0.6037
+warehouse,small,20,32,14,Greedy Best-First,solved,54.0,38.0,1.42105,0,38,38,87,49,0.1903
+warehouse,small,20,32,14,A*,solved,38.0,38.0,1.0,1,38,55,95,40,0.3032
+warehouse,small,20,32,15,BFS,solved,38.0,38.0,1.0,1,28,219,230,15,0.5296
+warehouse,small,20,32,15,DFS,solved,38.0,38.0,1.0,1,28,28,58,30,0.1104
+warehouse,small,20,32,15,IDS,solved,38.0,38.0,1.0,1,28,3308,3770,30,16.7823
+warehouse,small,20,32,15,UCS,solved,38.0,38.0,1.0,1,28,292,306,15,1.1787
+warehouse,small,20,32,15,Greedy Best-First,solved,38.0,38.0,1.0,1,28,28,58,30,0.1498
+warehouse,small,20,32,15,A*,solved,38.0,38.0,1.0,1,28,85,101,28,0.3664
+warehouse,small,20,32,16,BFS,solved,27.0,27.0,1.0,1,27,289,300,19,0.6024
+warehouse,small,20,32,16,DFS,solved,29.0,27.0,1.07407,0,29,220,239,67,0.6027
+warehouse,small,20,32,16,IDS,solved,27.0,27.0,1.0,1,27,4479,5122,18,9.4457
+warehouse,small,20,32,16,UCS,solved,27.0,27.0,1.0,1,27,284,298,22,0.4467
+warehouse,small,20,32,16,Greedy Best-First,solved,27.0,27.0,1.0,1,27,27,48,21,0.0643
+warehouse,small,20,32,16,A*,solved,27.0,27.0,1.0,1,27,27,48,21,0.062
+warehouse,small,20,32,17,BFS,solved,49.0,31.0,1.58065,0,25,329,340,22,0.6378
+warehouse,small,20,32,17,DFS,solved,63.0,31.0,2.03226,0,45,322,359,80,0.7942
+warehouse,small,20,32,17,IDS,solved,49.0,31.0,1.58065,0,25,5977,6845,22,10.2185
+warehouse,small,20,32,17,UCS,solved,31.0,31.0,1.0,1,31,341,350,21,0.5877
+warehouse,small,20,32,17,Greedy Best-First,solved,49.0,31.0,1.58065,0,25,28,41,13,0.0642
+warehouse,small,20,32,17,A*,solved,31.0,31.0,1.0,1,31,44,64,20,0.0937
+warehouse,small,20,32,18,BFS,solved,17.0,17.0,1.0,1,17,157,172,20,0.1849
+warehouse,small,20,32,18,DFS,solved,133.0,17.0,7.82353,0,121,266,310,46,0.3336
+warehouse,small,20,32,18,IDS,solved,17.0,17.0,1.0,1,17,1057,1276,9,1.1073
+warehouse,small,20,32,18,UCS,solved,17.0,17.0,1.0,1,17,145,161,20,0.2284
+warehouse,small,20,32,18,Greedy Best-First,solved,25.0,17.0,1.47059,0,25,31,44,13,0.0608
+warehouse,small,20,32,18,A*,solved,17.0,17.0,1.0,1,17,31,40,9,0.0574
+warehouse,small,20,32,19,BFS,solved,22.0,22.0,1.0,1,22,232,247,20,0.2399
+warehouse,small,20,32,19,DFS,solved,24.0,22.0,1.09091,0,24,162,175,55,0.2039
+warehouse,small,20,32,19,IDS,solved,22.0,22.0,1.0,1,22,2297,2709,12,2.3322
+warehouse,small,20,32,19,UCS,solved,22.0,22.0,1.0,1,22,222,241,25,0.3264
+warehouse,small,20,32,19,Greedy Best-First,solved,22.0,22.0,1.0,1,22,22,35,13,0.047
+warehouse,small,20,32,19,A*,solved,22.0,22.0,1.0,1,22,22,35,13,0.0465
+warehouse,small,20,32,20,BFS,solved,48.0,38.0,1.26316,0,38,309,319,15,0.3248
+warehouse,small,20,32,20,DFS,solved,94.0,38.0,2.47368,0,76,76,132,56,0.1277
+warehouse,small,20,32,20,IDS,solved,48.0,38.0,1.26316,0,38,11030,12044,31,10.6905
+warehouse,small,20,32,20,UCS,solved,38.0,38.0,1.0,1,38,300,311,15,0.4386
+warehouse,small,20,32,20,Greedy Best-First,solved,58.0,38.0,1.52632,0,46,53,80,27,0.1063
+warehouse,small,20,32,20,A*,solved,38.0,38.0,1.0,1,38,118,153,32,0.2259
+warehouse,small,20,32,21,BFS,solved,43.0,41.0,1.04878,0,39,349,352,17,0.3574
+warehouse,small,20,32,21,DFS,solved,267.0,41.0,6.5122,0,215,274,352,81,0.3639
+warehouse,small,20,32,21,IDS,solved,43.0,41.0,1.04878,0,39,22254,24164,28,22.0128
+warehouse,small,20,32,21,UCS,solved,41.0,41.0,1.0,1,39,349,354,23,0.5509
+warehouse,small,20,32,21,Greedy Best-First,solved,51.0,41.0,1.2439,0,47,56,82,26,0.1095
+warehouse,small,20,32,21,A*,solved,41.0,41.0,1.0,1,39,106,147,41,0.2013
+warehouse,small,20,32,22,BFS,solved,19.0,19.0,1.0,1,19,207,224,18,0.2185
+warehouse,small,20,32,22,DFS,solved,107.0,19.0,5.63158,0,65,322,358,82,0.3964
+warehouse,small,20,32,22,IDS,solved,19.0,19.0,1.0,1,19,2625,3102,19,2.6103
+warehouse,small,20,32,22,UCS,solved,19.0,19.0,1.0,1,19,193,218,26,0.2971
+warehouse,small,20,32,22,Greedy Best-First,solved,19.0,19.0,1.0,1,19,19,32,13,0.0437
+warehouse,small,20,32,22,A*,solved,19.0,19.0,1.0,1,19,19,32,13,0.0433
+warehouse,small,20,32,23,BFS,solved,20.0,20.0,1.0,1,20,189,197,20,0.1941
+warehouse,small,20,32,23,DFS,solved,148.0,20.0,7.4,0,106,124,187,64,0.1829
+warehouse,small,20,32,23,IDS,solved,20.0,20.0,1.0,1,20,2379,2785,19,2.4379
+warehouse,small,20,32,23,UCS,solved,20.0,20.0,1.0,1,20,188,197,20,0.2745
+warehouse,small,20,32,23,Greedy Best-First,solved,20.0,20.0,1.0,1,20,20,44,24,0.0527
+warehouse,small,20,32,23,A*,solved,20.0,20.0,1.0,1,20,40,58,18,0.077
+warehouse,small,20,32,24,BFS,solved,57.0,45.0,1.26667,0,45,356,359,14,0.5934
+warehouse,small,20,32,24,DFS,solved,259.0,45.0,5.75556,0,209,265,344,79,0.5578
+warehouse,small,20,32,24,IDS,solved,57.0,45.0,1.26667,0,45,22111,23894,35,23.1295
+warehouse,small,20,32,24,UCS,solved,45.0,45.0,1.0,1,45,356,360,19,0.5443
+warehouse,small,20,32,24,Greedy Best-First,solved,61.0,45.0,1.35556,0,47,56,117,61,0.1463
+warehouse,small,20,32,24,A*,solved,45.0,45.0,1.0,1,45,129,180,51,0.2906
+warehouse,medium,37,53,0,BFS,solved,57.0,43.0,1.32558,0,43,694,715,33,1.5195
+warehouse,medium,37,53,0,DFS,solved,195.0,43.0,4.53488,0,167,491,541,81,1.3221
+warehouse,medium,37,53,0,IDS,solved,57.0,43.0,1.32558,0,43,22807,24888,21,45.2441
+warehouse,medium,37,53,0,UCS,solved,43.0,43.0,1.0,1,43,669,699,36,1.343
+warehouse,medium,37,53,0,Greedy Best-First,solved,57.0,43.0,1.32558,0,43,45,61,16,0.1078
+warehouse,medium,37,53,0,A*,solved,43.0,43.0,1.0,1,43,43,59,16,0.0903
+warehouse,medium,37,53,1,BFS,solved,49.0,49.0,1.0,1,49,738,752,27,1.1469
+warehouse,medium,37,53,1,DFS,solved,469.0,49.0,9.57143,0,395,513,643,131,0.8633
+warehouse,medium,37,53,1,IDS,solved,49.0,49.0,1.0,1,49,55335,59303,42,88.0239
+warehouse,medium,37,53,1,UCS,solved,49.0,49.0,1.0,1,49,734,753,27,2.406
+warehouse,medium,37,53,1,Greedy Best-First,solved,65.0,49.0,1.32653,0,65,98,133,35,0.4603
+warehouse,medium,37,53,1,A*,solved,49.0,49.0,1.0,1,49,141,177,36,0.4858
+warehouse,medium,37,53,2,BFS,solved,35.0,35.0,1.0,1,35,407,428,22,0.7145
+warehouse,medium,37,53,2,DFS,solved,575.0,35.0,16.42857,0,493,738,901,171,1.711
+warehouse,medium,37,53,2,IDS,solved,35.0,35.0,1.0,1,35,12654,13867,36,19.4651
+warehouse,medium,37,53,2,UCS,solved,35.0,35.0,1.0,1,35,403,424,22,0.6972
+warehouse,medium,37,53,2,Greedy Best-First,solved,35.0,35.0,1.0,1,35,38,52,14,0.1066
+warehouse,medium,37,53,2,A*,solved,35.0,35.0,1.0,1,35,38,52,14,0.0886
+warehouse,medium,37,53,3,BFS,solved,56.0,56.0,1.0,1,56,794,808,28,0.9967
+warehouse,medium,37,53,3,DFS,solved,268.0,56.0,4.78571,0,236,283,399,117,0.4299
+warehouse,medium,37,53,3,IDS,solved,56.0,56.0,1.0,1,56,46254,49529,35,66.2336
+warehouse,medium,37,53,3,UCS,solved,56.0,56.0,1.0,1,56,794,809,28,2.7119
+warehouse,medium,37,53,3,Greedy Best-First,solved,74.0,56.0,1.32143,0,66,76,118,42,0.6794
+warehouse,medium,37,53,3,A*,solved,56.0,56.0,1.0,1,56,79,108,29,0.3923
+warehouse,medium,37,53,4,BFS,solved,51.0,51.0,1.0,1,51,777,797,26,1.7867
+warehouse,medium,37,53,4,DFS,solved,151.0,51.0,2.96078,0,133,143,240,97,0.4859
+warehouse,medium,37,53,4,IDS,solved,51.0,51.0,1.0,1,51,56290,60114,45,83.8385
+warehouse,medium,37,53,4,UCS,solved,51.0,51.0,1.0,1,51,765,788,26,1.1364
+warehouse,medium,37,53,4,Greedy Best-First,solved,51.0,51.0,1.0,1,51,62,92,30,0.123
+warehouse,medium,37,53,4,A*,solved,51.0,51.0,1.0,1,51,139,176,34,0.2535
+warehouse,medium,37,53,5,BFS,solved,38.0,38.0,1.0,1,38,498,518,21,0.518
+warehouse,medium,37,53,5,DFS,solved,330.0,38.0,8.68421,0,272,322,421,100,0.7873
+warehouse,medium,37,53,5,IDS,solved,38.0,38.0,1.0,1,38,17398,19090,31,19.1599
+warehouse,medium,37,53,5,UCS,solved,38.0,38.0,1.0,1,38,484,504,23,0.7306
+warehouse,medium,37,53,5,Greedy Best-First,solved,84.0,38.0,2.21053,0,56,71,95,24,0.1294
+warehouse,medium,37,53,5,A*,solved,38.0,38.0,1.0,1,38,55,74,19,0.1015
+warehouse,medium,37,53,6,BFS,solved,54.0,54.0,1.0,1,54,959,962,34,0.9372
+warehouse,medium,37,53,6,DFS,solved,520.0,54.0,9.62963,0,474,743,891,148,0.9361
+warehouse,medium,37,53,6,IDS,solved,54.0,54.0,1.0,1,54,81573,86838,37,111.3624
+warehouse,medium,37,53,6,UCS,solved,54.0,54.0,1.0,1,54,959,963,37,1.678
+warehouse,medium,37,53,6,Greedy Best-First,solved,54.0,54.0,1.0,1,54,58,97,39,0.1295
+warehouse,medium,37,53,6,A*,solved,54.0,54.0,1.0,1,54,58,97,39,0.1272
+warehouse,medium,37,53,7,BFS,solved,30.0,30.0,1.0,1,30,330,350,21,0.6313
+warehouse,medium,37,53,7,DFS,solved,242.0,30.0,8.06667,0,190,256,326,70,0.5758
+warehouse,medium,37,53,7,IDS,solved,30.0,30.0,1.0,1,30,5323,5935,27,7.6572
+warehouse,medium,37,53,7,UCS,solved,30.0,30.0,1.0,1,30,311,331,20,0.8577
+warehouse,medium,37,53,7,Greedy Best-First,solved,48.0,30.0,1.6,0,44,57,87,30,0.1378
+warehouse,medium,37,53,7,A*,solved,30.0,30.0,1.0,1,30,70,92,22,0.1324
+warehouse,medium,37,53,8,BFS,solved,48.0,48.0,1.0,1,48,652,669,23,0.6488
+warehouse,medium,37,53,8,DFS,solved,250.0,48.0,5.20833,0,218,271,383,112,0.3626
+warehouse,medium,37,53,8,IDS,solved,48.0,48.0,1.0,1,48,37844,40639,48,41.7745
+warehouse,medium,37,53,8,UCS,solved,48.0,48.0,1.0,1,48,643,660,25,1.9324
+warehouse,medium,37,53,8,Greedy Best-First,solved,48.0,48.0,1.0,1,48,68,96,28,0.3118
+warehouse,medium,37,53,8,A*,solved,48.0,48.0,1.0,1,48,255,296,60,1.1215
+warehouse,medium,37,53,9,BFS,solved,56.0,56.0,1.0,1,56,911,919,31,2.4406
+warehouse,medium,37,53,9,DFS,solved,216.0,56.0,3.85714,0,188,646,699,98,2.1112
+warehouse,medium,37,53,9,IDS,solved,56.0,56.0,1.0,1,56,60488,64592,29,116.8006
+warehouse,medium,37,53,9,UCS,solved,56.0,56.0,1.0,1,56,903,917,31,2.4165
+warehouse,medium,37,53,9,Greedy Best-First,solved,60.0,56.0,1.07143,0,60,71,109,38,0.1561
+warehouse,medium,37,53,9,A*,solved,56.0,56.0,1.0,1,56,82,108,26,0.153
+warehouse,medium,37,53,10,BFS,solved,43.0,43.0,1.0,1,43,906,920,36,1.672
+warehouse,medium,37,53,10,DFS,solved,617.0,43.0,14.34884,0,529,712,875,166,0.9687
+warehouse,medium,37,53,10,IDS,solved,43.0,43.0,1.0,1,43,32779,36078,32,44.76
+warehouse,medium,37,53,10,UCS,solved,43.0,43.0,1.0,1,43,884,903,38,1.4512
+warehouse,medium,37,53,10,Greedy Best-First,solved,43.0,43.0,1.0,1,43,43,87,44,0.1118
+warehouse,medium,37,53,10,A*,solved,43.0,43.0,1.0,1,43,43,87,44,0.1056
+warehouse,medium,37,53,11,BFS,solved,62.0,62.0,1.0,1,62,961,963,34,1.2513
+warehouse,medium,37,53,11,DFS,solved,550.0,62.0,8.87097,0,462,687,833,147,1.12
+warehouse,medium,37,53,11,IDS,solved,62.0,62.0,1.0,1,62,136072,143328,52,157.3297
+warehouse,medium,37,53,11,UCS,solved,62.0,62.0,1.0,1,62,959,964,44,1.4793
+warehouse,medium,37,53,11,Greedy Best-First,solved,62.0,62.0,1.0,1,62,63,85,22,0.1201
+warehouse,medium,37,53,11,A*,solved,62.0,62.0,1.0,1,62,63,85,22,0.1177
+warehouse,medium,37,53,12,BFS,solved,50.0,50.0,1.0,1,42,628,644,26,0.6371
+warehouse,medium,37,53,12,DFS,solved,276.0,50.0,5.52,0,236,295,411,117,0.4033
+warehouse,medium,37,53,12,IDS,solved,50.0,50.0,1.0,1,42,29522,32052,35,33.6147
+warehouse,medium,37,53,12,UCS,solved,50.0,50.0,1.0,1,42,729,749,26,1.1837
+warehouse,medium,37,53,12,Greedy Best-First,solved,56.0,50.0,1.12,0,50,78,102,24,0.1576
+warehouse,medium,37,53,12,A*,solved,50.0,50.0,1.0,1,42,250,297,36,0.8749
+warehouse,medium,37,53,13,BFS,solved,61.0,61.0,1.0,1,61,870,884,23,1.2692
+warehouse,medium,37,53,13,DFS,solved,651.0,61.0,10.67213,0,543,760,916,159,0.9921
+warehouse,medium,37,53,13,IDS,solved,61.0,61.0,1.0,1,61,97496,103295,37,137.9986
+warehouse,medium,37,53,13,UCS,solved,61.0,61.0,1.0,1,61,843,862,24,1.2791
+warehouse,medium,37,53,13,Greedy Best-First,solved,73.0,61.0,1.19672,0,73,128,170,42,0.2347
+warehouse,medium,37,53,13,A*,solved,61.0,61.0,1.0,1,61,182,222,35,0.3211
+warehouse,medium,37,53,14,BFS,solved,89.0,87.0,1.02299,0,75,956,960,25,1.2649
+warehouse,medium,37,53,14,DFS,solved,89.0,87.0,1.02299,0,75,75,131,56,0.2778
+warehouse,medium,37,53,14,IDS,solved,89.0,87.0,1.02299,0,75,151111,158378,56,202.3829
+warehouse,medium,37,53,14,UCS,solved,87.0,87.0,1.0,1,75,963,969,26,2.4053
+warehouse,medium,37,53,14,Greedy Best-First,solved,89.0,87.0,1.02299,0,75,75,131,56,0.188
+warehouse,medium,37,53,14,A*,solved,87.0,87.0,1.0,1,75,622,749,128,1.5394
+warehouse,medium,37,53,15,BFS,solved,53.0,53.0,1.0,1,53,622,638,21,1.3941
+warehouse,medium,37,53,15,DFS,solved,263.0,53.0,4.96226,0,211,297,375,80,0.7835
+warehouse,medium,37,53,15,IDS,solved,53.0,53.0,1.0,1,53,30165,32411,41,39.1404
+warehouse,medium,37,53,15,UCS,solved,53.0,53.0,1.0,1,53,619,635,24,0.9919
+warehouse,medium,37,53,15,Greedy Best-First,solved,71.0,53.0,1.33962,0,57,72,130,58,0.1721
+warehouse,medium,37,53,15,A*,solved,53.0,53.0,1.0,1,53,139,182,43,0.2806
+warehouse,medium,37,53,16,BFS,solved,78.0,74.0,1.05405,0,70,958,962,24,1.0311
+warehouse,medium,37,53,16,DFS,solved,96.0,74.0,1.2973,0,78,78,141,63,0.1493
+warehouse,medium,37,53,16,IDS,solved,78.0,74.0,1.05405,0,70,124603,130826,57,193.1802
+warehouse,medium,37,53,16,UCS,solved,74.0,74.0,1.0,1,70,947,953,23,4.6013
+warehouse,medium,37,53,16,Greedy Best-First,solved,78.0,74.0,1.05405,0,70,78,115,37,0.3789
+warehouse,medium,37,53,16,A*,solved,74.0,74.0,1.0,1,70,347,399,39,1.795
+warehouse,medium,37,53,17,BFS,solved,48.0,48.0,1.0,1,48,739,756,26,2.792
+warehouse,medium,37,53,17,DFS,solved,376.0,48.0,7.83333,0,330,459,572,114,1.5835
+warehouse,medium,37,53,17,IDS,solved,48.0,48.0,1.0,1,48,49003,52550,42,92.0375
+warehouse,medium,37,53,17,UCS,solved,48.0,48.0,1.0,1,48,739,758,30,1.5242
+warehouse,medium,37,53,17,Greedy Best-First,solved,52.0,48.0,1.08333,0,52,66,84,18,0.13
+warehouse,medium,37,53,17,A*,solved,48.0,48.0,1.0,1,48,99,128,29,0.2697
+warehouse,medium,37,53,18,BFS,solved,49.0,49.0,1.0,1,43,566,578,25,0.6761
+warehouse,medium,37,53,18,DFS,solved,51.0,49.0,1.04082,0,45,942,967,172,1.2612
+warehouse,medium,37,53,18,IDS,solved,49.0,49.0,1.0,1,43,19477,21185,24,28.0233
+warehouse,medium,37,53,18,UCS,solved,49.0,49.0,1.0,1,43,559,575,26,1.5123
+warehouse,medium,37,53,18,Greedy Best-First,solved,49.0,49.0,1.0,1,43,43,71,28,0.18
+warehouse,medium,37,53,18,A*,solved,49.0,49.0,1.0,1,43,44,72,28,0.1686
+warehouse,medium,37,53,19,BFS,solved,45.0,31.0,1.45161,0,31,406,430,30,0.7703
+warehouse,medium,37,53,19,DFS,solved,47.0,31.0,1.51613,0,33,946,963,161,1.6555
+warehouse,medium,37,53,19,IDS,solved,45.0,31.0,1.45161,0,31,4324,4976,16,6.4104
+warehouse,medium,37,53,19,UCS,solved,31.0,31.0,1.0,1,31,398,429,37,1.1372
+warehouse,medium,37,53,19,Greedy Best-First,solved,45.0,31.0,1.45161,0,31,31,49,18,0.1213
+warehouse,medium,37,53,19,A*,solved,31.0,31.0,1.0,1,31,31,46,15,0.1135
+warehouse,medium,37,53,20,BFS,solved,39.0,39.0,1.0,1,39,615,634,25,0.6959
+warehouse,medium,37,53,20,DFS,solved,315.0,39.0,8.07692,0,255,818,932,171,1.9468
+warehouse,medium,37,53,20,IDS,solved,39.0,39.0,1.0,1,39,27203,29618,37,32.1316
+warehouse,medium,37,53,20,UCS,solved,39.0,39.0,1.0,1,39,615,635,25,1.3498
+warehouse,medium,37,53,20,Greedy Best-First,solved,39.0,39.0,1.0,1,39,41,61,20,0.0907
+warehouse,medium,37,53,20,A*,solved,39.0,39.0,1.0,1,39,41,61,20,0.0827
+warehouse,medium,37,53,21,BFS,solved,58.0,58.0,1.0,1,58,829,848,27,0.9703
+warehouse,medium,37,53,21,DFS,solved,150.0,58.0,2.58621,0,132,144,241,97,0.2282
+warehouse,medium,37,53,21,IDS,solved,58.0,58.0,1.0,1,58,71145,75512,50,95.4904
+warehouse,medium,37,53,21,UCS,solved,58.0,58.0,1.0,1,58,818,842,27,1.487
+warehouse,medium,37,53,21,Greedy Best-First,solved,60.0,58.0,1.03448,0,60,94,129,35,0.1862
+warehouse,medium,37,53,21,A*,solved,58.0,58.0,1.0,1,58,225,268,37,0.3991
+warehouse,medium,37,53,22,BFS,solved,37.0,37.0,1.0,1,37,597,617,27,0.6031
+warehouse,medium,37,53,22,DFS,solved,287.0,37.0,7.75676,0,227,289,386,98,0.7017
+warehouse,medium,37,53,22,IDS,solved,37.0,37.0,1.0,1,37,18615,20627,37,22.5474
+warehouse,medium,37,53,22,UCS,solved,37.0,37.0,1.0,1,37,577,599,26,0.8865
+warehouse,medium,37,53,22,Greedy Best-First,solved,43.0,37.0,1.16216,0,43,46,68,22,0.0966
+warehouse,medium,37,53,22,A*,solved,37.0,37.0,1.0,1,37,45,64,19,0.0915
+warehouse,medium,37,53,23,BFS,solved,72.0,70.0,1.02857,0,64,860,868,23,1.4668
+warehouse,medium,37,53,23,DFS,solved,592.0,70.0,8.45714,0,510,633,793,160,1.1167
+warehouse,medium,37,53,23,IDS,solved,72.0,70.0,1.02857,0,64,105217,111170,45,167.9275
+warehouse,medium,37,53,23,UCS,solved,70.0,70.0,1.0,1,64,864,876,24,2.8476
+warehouse,medium,37,53,23,Greedy Best-First,solved,82.0,70.0,1.17143,0,78,103,142,39,0.4202
+warehouse,medium,37,53,23,A*,solved,70.0,70.0,1.0,1,64,248,307,53,0.9176
+warehouse,medium,37,53,24,BFS,solved,50.0,42.0,1.19048,0,36,752,776,33,1.5721
+warehouse,medium,37,53,24,DFS,solved,172.0,42.0,4.09524,0,154,186,263,78,0.5492
+warehouse,medium,37,53,24,IDS,solved,50.0,42.0,1.19048,0,36,21444,23915,30,54.138
+warehouse,medium,37,53,24,UCS,solved,42.0,42.0,1.0,1,42,858,878,34,1.9524
+warehouse,medium,37,53,24,Greedy Best-First,solved,50.0,42.0,1.19048,0,36,36,53,17,0.108
+warehouse,medium,37,53,24,A*,solved,42.0,42.0,1.0,1,42,150,174,26,0.3864
+warehouse,large,58,80,0,BFS,solved,86.0,70.0,1.22857,0,66,1952,1966,53,4.4974
+warehouse,large,58,80,0,DFS,solved,990.0,70.0,14.14286,0,872,1336,1582,246,3.1338
+warehouse,large,58,80,0,IDS,solved,86.0,70.0,1.22857,0,66,170905,180987,33,312.3379
+warehouse,large,58,80,0,UCS,solved,70.0,70.0,1.0,1,66,1985,2002,55,3.3611
+warehouse,large,58,80,0,Greedy Best-First,solved,86.0,70.0,1.22857,0,66,87,118,31,0.1656
+warehouse,large,58,80,0,A*,solved,70.0,70.0,1.0,1,66,486,565,73,0.856
+warehouse,large,58,80,1,BFS,solved,57.0,57.0,1.0,1,57,1160,1191,38,1.1293
+warehouse,large,58,80,1,DFS,solved,695.0,57.0,12.19298,0,629,1817,2001,284,2.2312
+warehouse,large,58,80,1,IDS,solved,57.0,57.0,1.0,1,57,92021,98260,55,105.7136
+warehouse,large,58,80,1,UCS,solved,57.0,57.0,1.0,1,57,1134,1173,45,1.6707
+warehouse,large,58,80,1,Greedy Best-First,solved,61.0,57.0,1.07018,0,61,87,118,31,0.1626
+warehouse,large,58,80,1,A*,solved,57.0,57.0,1.0,1,57,80,110,30,0.2158
+warehouse,large,58,80,2,BFS,solved,63.0,63.0,1.0,1,63,1417,1436,39,1.4476
+warehouse,large,58,80,2,DFS,solved,705.0,63.0,11.19048,0,639,1873,2051,277,2.9644
+warehouse,large,58,80,2,IDS,solved,63.0,63.0,1.0,1,63,135403,143436,52,271.9782
+warehouse,large,58,80,2,UCS,solved,63.0,63.0,1.0,1,63,1417,1436,39,2.4492
+warehouse,large,58,80,2,Greedy Best-First,solved,99.0,63.0,1.57143,0,83,113,147,34,0.3321
+warehouse,large,58,80,2,A*,solved,63.0,63.0,1.0,1,63,170,204,34,0.3975
+warehouse,large,58,80,3,BFS,solved,79.0,69.0,1.14493,0,69,1187,1212,31,3.7242
+warehouse,large,58,80,3,DFS,solved,741.0,69.0,10.73913,0,669,1792,1980,269,7.5103
+warehouse,large,58,80,3,IDS,solved,79.0,69.0,1.14493,0,69,142280,150259,52,159.1759
+warehouse,large,58,80,3,UCS,solved,69.0,69.0,1.0,1,69,1181,1211,34,1.7412
+warehouse,large,58,80,3,Greedy Best-First,solved,89.0,69.0,1.28986,0,71,71,140,69,0.1678
+warehouse,large,58,80,3,A*,solved,69.0,69.0,1.0,1,69,81,148,67,0.1857
+warehouse,large,58,80,4,BFS,solved,58.0,58.0,1.0,1,50,1146,1174,46,1.1865
+warehouse,large,58,80,4,DFS,solved,956.0,58.0,16.48276,0,866,1302,1551,249,1.7903
+warehouse,large,58,80,4,IDS,solved,58.0,58.0,1.0,1,50,65349,70276,49,107.3086
+warehouse,large,58,80,4,UCS,solved,58.0,58.0,1.0,1,50,1349,1381,56,4.0023
+warehouse,large,58,80,4,Greedy Best-First,solved,82.0,58.0,1.41379,0,74,121,149,28,0.2378
+warehouse,large,58,80,4,A*,solved,58.0,58.0,1.0,1,50,397,440,72,0.75
+warehouse,large,58,80,5,BFS,solved,83.0,83.0,1.0,1,83,1603,1626,35,2.4018
+warehouse,large,58,80,5,DFS,solved,345.0,83.0,4.15663,0,295,380,548,172,0.5786
+warehouse,large,58,80,5,IDS,solved,83.0,83.0,1.0,1,83,174062,182366,44,208.9854
+warehouse,large,58,80,5,UCS,solved,83.0,83.0,1.0,1,83,1601,1623,42,4.9832
+warehouse,large,58,80,5,Greedy Best-First,solved,117.0,83.0,1.40964,0,101,129,180,51,0.8825
+warehouse,large,58,80,5,A*,solved,83.0,83.0,1.0,1,83,428,488,60,1.3602
+warehouse,large,58,80,6,BFS,solved,66.0,66.0,1.0,1,66,1558,1582,38,3.1323
+warehouse,large,58,80,6,DFS,solved,1042.0,66.0,15.78788,0,896,1396,1644,248,3.8393
+warehouse,large,58,80,6,IDS,solved,66.0,66.0,1.0,1,66,149503,157885,41,280.3391
+warehouse,large,58,80,6,UCS,solved,66.0,66.0,1.0,1,66,1554,1579,43,4.7255
+warehouse,large,58,80,6,Greedy Best-First,solved,114.0,66.0,1.72727,0,114,187,234,47,0.5814
+warehouse,large,58,80,6,A*,solved,66.0,66.0,1.0,1,66,169,208,39,0.5187
+warehouse,large,58,80,7,BFS,solved,93.0,93.0,1.0,1,93,2021,2042,37,2.63
+warehouse,large,58,80,7,DFS,solved,199.0,93.0,2.13978,0,181,1964,2102,298,3.1384
+warehouse,large,58,80,7,IDS,solved,93.0,93.0,1.0,1,93,482628,500257,80,572.4091
+warehouse,large,58,80,7,UCS,solved,93.0,93.0,1.0,1,93,2002,2029,39,3.0492
+warehouse,large,58,80,7,Greedy Best-First,solved,103.0,93.0,1.10753,0,103,203,251,48,0.3441
+warehouse,large,58,80,7,A*,solved,93.0,93.0,1.0,1,93,550,648,80,0.9486
+warehouse,large,58,80,8,BFS,solved,94.0,94.0,1.0,1,94,1825,1846,31,1.7561
+warehouse,large,58,80,8,DFS,solved,906.0,94.0,9.6383,0,826,1319,1542,223,1.5799
+warehouse,large,58,80,8,IDS,solved,94.0,94.0,1.0,1,94,495264,514506,67,612.0555
+warehouse,large,58,80,8,UCS,solved,94.0,94.0,1.0,1,94,1818,1842,32,2.714
+warehouse,large,58,80,8,Greedy Best-First,solved,108.0,94.0,1.14894,0,108,143,194,51,0.2625
+warehouse,large,58,80,8,A*,solved,94.0,94.0,1.0,1,94,297,366,65,0.5282
+warehouse,large,58,80,9,BFS,solved,83.0,83.0,1.0,1,83,1645,1665,35,1.6136
+warehouse,large,58,80,9,DFS,solved,951.0,83.0,11.45783,0,827,1451,1635,187,1.7517
+warehouse,large,58,80,9,IDS,solved,83.0,83.0,1.0,1,83,194541,204056,49,231.0423
+warehouse,large,58,80,9,UCS,solved,83.0,83.0,1.0,1,83,1644,1665,44,2.4456
+warehouse,large,58,80,9,Greedy Best-First,solved,99.0,83.0,1.19277,0,99,140,191,50,0.2649
+warehouse,large,58,80,9,A*,solved,83.0,83.0,1.0,1,83,110,157,47,0.2127
+maze,small,19,31,0,BFS,solved,49.0,49.0,1.0,1,41,162,169,7,0.1656
+maze,small,19,31,0,DFS,solved,119.0,49.0,2.42857,0,95,144,153,10,0.1718
+maze,small,19,31,0,IDS,solved,49.0,49.0,1.0,1,41,5039,5352,6,4.5296
+maze,small,19,31,0,UCS,solved,49.0,49.0,1.0,1,41,187,198,10,0.2606
+maze,small,19,31,0,Greedy Best-First,solved,71.0,49.0,1.44898,0,57,69,79,9,0.1104
+maze,small,19,31,0,A*,solved,49.0,49.0,1.0,1,41,117,127,8,0.1809
+maze,small,19,31,1,BFS,solved,87.0,85.0,1.02353,0,73,274,275,12,0.2627
+maze,small,19,31,1,DFS,solved,115.0,85.0,1.35294,0,97,113,122,9,0.1383
+maze,small,19,31,1,IDS,solved,87.0,85.0,1.02353,0,73,20712,21491,8,21.3507
+maze,small,19,31,1,UCS,solved,85.0,85.0,1.0,1,77,274,276,12,0.6538
+maze,small,19,31,1,Greedy Best-First,solved,93.0,85.0,1.09412,0,81,118,126,9,0.1805
+maze,small,19,31,1,A*,solved,85.0,85.0,1.0,1,77,274,278,11,0.4047
+maze,small,19,31,2,BFS,solved,58.0,58.0,1.0,1,46,224,230,9,0.2266
+maze,small,19,31,2,DFS,solved,58.0,58.0,1.0,1,46,46,54,8,0.0649
+maze,small,19,31,2,IDS,solved,58.0,58.0,1.0,1,46,6216,6632,8,8.2433
+maze,small,19,31,2,UCS,solved,58.0,58.0,1.0,1,46,242,248,8,0.4078
+maze,small,19,31,2,Greedy Best-First,solved,58.0,58.0,1.0,1,46,56,64,8,0.0915
+maze,small,19,31,2,A*,solved,58.0,58.0,1.0,1,46,151,157,12,0.2391
+maze,small,19,31,3,BFS,solved,59.0,59.0,1.0,1,55,262,265,10,0.2508
+maze,small,19,31,3,DFS,solved,79.0,59.0,1.33898,0,67,127,134,8,0.1472
+maze,small,19,31,3,IDS,solved,59.0,59.0,1.0,1,55,10840,11357,8,12.6041
+maze,small,19,31,3,UCS,solved,59.0,59.0,1.0,1,55,246,250,9,0.3541
+maze,small,19,31,3,Greedy Best-First,solved,63.0,59.0,1.0678,0,63,67,76,9,0.1122
+maze,small,19,31,3,A*,solved,59.0,59.0,1.0,1,55,154,163,9,0.2298
+maze,small,19,31,4,BFS,solved,35.0,35.0,1.0,1,35,169,174,8,0.1653
+maze,small,19,31,4,DFS,solved,55.0,35.0,1.57143,0,47,75,78,5,0.0916
+maze,small,19,31,4,IDS,solved,35.0,35.0,1.0,1,35,2854,3095,5,2.888
+maze,small,19,31,4,UCS,solved,35.0,35.0,1.0,1,35,151,159,8,0.2262
+maze,small,19,31,4,Greedy Best-First,solved,35.0,35.0,1.0,1,35,39,42,4,0.0617
+maze,small,19,31,4,A*,solved,35.0,35.0,1.0,1,35,57,63,6,0.0893
+maze,small,19,31,5,BFS,solved,32.0,32.0,1.0,1,28,130,135,8,0.1345
+maze,small,19,31,5,DFS,solved,32.0,32.0,1.0,1,28,28,35,7,0.0413
+maze,small,19,31,5,IDS,solved,32.0,32.0,1.0,1,28,1987,2160,7,1.8529
+maze,small,19,31,5,UCS,solved,32.0,32.0,1.0,1,28,127,133,10,0.1746
+maze,small,19,31,5,Greedy Best-First,solved,32.0,32.0,1.0,1,28,36,43,7,0.0606
+maze,small,19,31,5,A*,solved,32.0,32.0,1.0,1,28,81,86,8,0.1296
+maze,small,19,31,6,BFS,solved,78.0,78.0,1.0,1,62,244,249,8,0.2312
+maze,small,19,31,6,DFS,solved,86.0,78.0,1.10256,0,66,120,127,10,0.1422
+maze,small,19,31,6,IDS,solved,78.0,78.0,1.0,1,62,6707,7069,8,6.2166
+maze,small,19,31,6,UCS,solved,78.0,78.0,1.0,1,62,251,255,8,0.3462
+maze,small,19,31,6,Greedy Best-First,solved,78.0,78.0,1.0,1,70,91,102,11,0.1443
+maze,small,19,31,6,A*,solved,78.0,78.0,1.0,1,70,209,220,11,0.327
+maze,small,19,31,7,BFS,solved,32.0,32.0,1.0,1,28,143,151,12,0.1563
+maze,small,19,31,7,DFS,solved,134.0,32.0,4.1875,0,112,156,166,10,0.202
+maze,small,19,31,7,IDS,solved,32.0,32.0,1.0,1,28,1352,1516,7,1.468
+maze,small,19,31,7,UCS,solved,32.0,32.0,1.0,1,28,129,138,12,0.2257
+maze,small,19,31,7,Greedy Best-First,solved,32.0,32.0,1.0,1,28,37,45,8,0.0781
+maze,small,19,31,7,A*,solved,32.0,32.0,1.0,1,28,47,57,10,0.097
+maze,small,19,31,8,BFS,solved,51.0,51.0,1.0,1,43,198,203,8,0.2491
+maze,small,19,31,8,DFS,solved,119.0,51.0,2.33333,0,97,161,171,10,0.2492
+maze,small,19,31,8,IDS,solved,51.0,51.0,1.0,1,43,4030,4310,8,5.8339
+maze,small,19,31,8,UCS,solved,51.0,51.0,1.0,1,43,194,199,9,0.504
+maze,small,19,31,8,Greedy Best-First,solved,51.0,51.0,1.0,1,43,43,48,5,0.1307
+maze,small,19,31,8,A*,solved,51.0,51.0,1.0,1,43,105,112,7,0.3257
+maze,small,19,31,9,BFS,solved,59.0,53.0,1.11321,0,47,226,234,8,0.4607
+maze,small,19,31,9,DFS,solved,53.0,53.0,1.0,1,49,67,71,5,0.1757
+maze,small,19,31,9,IDS,solved,59.0,53.0,1.11321,0,47,6460,6819,6,14.32
+maze,small,19,31,9,UCS,solved,53.0,53.0,1.0,1,49,230,237,8,0.7742
+maze,small,19,31,9,Greedy Best-First,solved,53.0,53.0,1.0,1,49,60,66,6,0.2123
+maze,small,19,31,9,A*,solved,53.0,53.0,1.0,1,49,139,148,9,0.4774
+maze,small,19,31,10,BFS,solved,70.0,70.0,1.0,1,56,274,276,8,0.6511
+maze,small,19,31,10,DFS,solved,116.0,70.0,1.65714,0,92,158,167,9,0.4505
+maze,small,19,31,10,IDS,solved,70.0,70.0,1.0,1,56,11030,11524,7,16.5821
+maze,small,19,31,10,UCS,solved,70.0,70.0,1.0,1,56,275,276,8,0.4616
+maze,small,19,31,10,Greedy Best-First,solved,80.0,70.0,1.14286,0,60,90,102,12,0.1756
+maze,small,19,31,10,A*,solved,70.0,70.0,1.0,1,56,263,271,9,0.4737
+maze,small,19,31,11,BFS,solved,77.0,75.0,1.02667,0,63,251,254,8,0.2859
+maze,small,19,31,11,DFS,solved,89.0,75.0,1.18667,0,69,123,130,10,0.1698
+maze,small,19,31,11,IDS,solved,77.0,75.0,1.02667,0,63,7306,7687,8,6.657
+maze,small,19,31,11,UCS,solved,75.0,75.0,1.0,1,67,239,247,8,0.3152
+maze,small,19,31,11,Greedy Best-First,solved,77.0,75.0,1.02667,0,63,114,124,10,0.1762
+maze,small,19,31,11,A*,solved,75.0,75.0,1.0,1,67,174,180,10,0.261
+maze,small,19,31,12,BFS,solved,63.0,61.0,1.03279,0,53,255,258,10,0.3573
+maze,small,19,31,12,DFS,solved,83.0,61.0,1.36066,0,67,127,135,9,0.1494
+maze,small,19,31,12,IDS,solved,63.0,61.0,1.03279,0,53,10085,10579,8,9.4142
+maze,small,19,31,12,UCS,solved,61.0,61.0,1.0,1,57,247,250,10,0.3455
+maze,small,19,31,12,Greedy Best-First,solved,63.0,61.0,1.03279,0,55,61,71,10,0.0999
+maze,small,19,31,12,A*,solved,61.0,61.0,1.0,1,57,180,192,11,0.4017
+maze,small,19,31,13,BFS,solved,48.0,48.0,1.0,1,44,210,217,9,0.2637
+maze,small,19,31,13,DFS,solved,48.0,48.0,1.0,1,44,50,56,6,0.0874
+maze,small,19,31,13,IDS,solved,48.0,48.0,1.0,1,44,6288,6653,7,9.3943
+maze,small,19,31,13,UCS,solved,48.0,48.0,1.0,1,44,183,190,7,0.6197
+maze,small,19,31,13,Greedy Best-First,solved,48.0,48.0,1.0,1,44,59,65,6,0.2201
+maze,small,19,31,13,A*,solved,48.0,48.0,1.0,1,44,129,135,6,0.4765
+maze,small,19,31,14,BFS,solved,30.0,30.0,1.0,1,26,120,127,8,0.1195
+maze,small,19,31,14,DFS,solved,100.0,30.0,3.33333,0,88,120,129,10,0.1427
+maze,small,19,31,14,IDS,solved,30.0,30.0,1.0,1,26,1197,1338,8,1.1319
+maze,small,19,31,14,UCS,solved,30.0,30.0,1.0,1,26,116,124,9,0.1596
+maze,small,19,31,14,Greedy Best-First,solved,30.0,30.0,1.0,1,26,28,36,8,0.0522
+maze,small,19,31,14,A*,solved,30.0,30.0,1.0,1,26,55,63,8,0.0876
+maze,small,19,31,15,BFS,solved,78.0,78.0,1.0,1,58,218,223,8,0.2068
+maze,small,19,31,15,DFS,solved,78.0,78.0,1.0,1,58,64,71,8,0.0797
+maze,small,19,31,15,IDS,solved,78.0,78.0,1.0,1,58,5144,5434,8,7.6411
+maze,small,19,31,15,UCS,solved,78.0,78.0,1.0,1,58,247,254,8,1.0481
+maze,small,19,31,15,Greedy Best-First,solved,78.0,78.0,1.0,1,58,73,81,9,0.3658
+maze,small,19,31,15,A*,solved,78.0,78.0,1.0,1,66,200,209,12,1.0879
+maze,small,19,31,16,BFS,solved,20.0,20.0,1.0,1,16,70,74,7,0.3105
+maze,small,19,31,16,DFS,solved,84.0,20.0,4.2,0,72,104,111,8,0.4829
+maze,small,19,31,16,IDS,solved,20.0,20.0,1.0,1,16,481,563,6,2.0655
+maze,small,19,31,16,UCS,solved,20.0,20.0,1.0,1,16,72,76,8,0.6101
+maze,small,19,31,16,Greedy Best-First,solved,20.0,20.0,1.0,1,16,18,24,6,0.1485
+maze,small,19,31,16,A*,solved,20.0,20.0,1.0,1,16,33,41,8,0.2292
+maze,small,19,31,17,BFS,solved,45.0,45.0,1.0,1,37,132,138,8,0.5373
+maze,small,19,31,17,DFS,solved,59.0,45.0,1.31111,0,45,55,61,6,0.2041
+maze,small,19,31,17,IDS,solved,45.0,45.0,1.0,1,37,3983,4289,5,10.408
+maze,small,19,31,17,UCS,solved,45.0,45.0,1.0,1,37,145,153,7,0.5392
+maze,small,19,31,17,Greedy Best-First,solved,59.0,45.0,1.31111,0,45,55,62,7,0.2317
+maze,small,19,31,17,A*,solved,45.0,45.0,1.0,1,37,88,96,7,0.362
+maze,small,19,31,18,BFS,solved,59.0,53.0,1.11321,0,51,239,244,7,0.5623
+maze,small,19,31,18,DFS,solved,73.0,53.0,1.37736,0,61,148,154,8,0.4284
+maze,small,19,31,18,IDS,solved,59.0,53.0,1.11321,0,51,6620,7008,7,21.8886
+maze,small,19,31,18,UCS,solved,53.0,53.0,1.0,1,53,218,226,8,0.4996
+maze,small,19,31,18,Greedy Best-First,solved,53.0,53.0,1.0,1,53,88,97,9,0.2327
+maze,small,19,31,18,A*,solved,53.0,53.0,1.0,1,53,169,180,12,0.6434
+maze,small,19,31,19,BFS,solved,22.0,22.0,1.0,1,22,88,92,7,0.1385
+maze,small,19,31,19,DFS,solved,22.0,22.0,1.0,1,22,28,31,3,0.0561
+maze,small,19,31,19,IDS,solved,22.0,22.0,1.0,1,22,1031,1169,5,1.6088
+maze,small,19,31,19,UCS,solved,22.0,22.0,1.0,1,22,77,83,6,0.1535
+maze,small,19,31,19,Greedy Best-First,solved,22.0,22.0,1.0,1,22,31,34,3,0.068
+maze,small,19,31,19,A*,solved,22.0,22.0,1.0,1,22,32,35,3,0.0647
+maze,small,19,31,20,BFS,solved,40.0,40.0,1.0,1,28,120,125,7,0.148
+maze,small,19,31,20,DFS,solved,40.0,40.0,1.0,1,28,28,35,7,0.054
+maze,small,19,31,20,IDS,solved,40.0,40.0,1.0,1,28,1752,1939,7,2.3774
+maze,small,19,31,20,UCS,solved,40.0,40.0,1.0,1,28,137,144,7,0.2224
+maze,small,19,31,20,Greedy Best-First,solved,40.0,40.0,1.0,1,28,36,43,7,0.0672
+maze,small,19,31,20,A*,solved,40.0,40.0,1.0,1,28,81,87,7,0.1557
+maze,small,19,31,21,BFS,solved,56.0,56.0,1.0,1,44,168,176,8,0.1831
+maze,small,19,31,21,DFS,solved,70.0,56.0,1.25,0,56,221,227,11,0.2673
+maze,small,19,31,21,IDS,solved,56.0,56.0,1.0,1,44,5560,5914,6,5.3833
+maze,small,19,31,21,UCS,solved,56.0,56.0,1.0,1,44,201,211,10,0.2804
+maze,small,19,31,21,Greedy Best-First,solved,56.0,56.0,1.0,1,48,68,77,9,0.1064
+maze,small,19,31,21,A*,solved,56.0,56.0,1.0,1,44,114,122,8,0.1778
+maze,small,19,31,22,BFS,solved,78.0,76.0,1.02632,0,64,238,243,8,0.2355
+maze,small,19,31,22,DFS,solved,96.0,76.0,1.26316,0,76,130,137,10,0.1552
+maze,small,19,31,22,IDS,solved,78.0,76.0,1.02632,0,64,6353,6693,8,6.0725
+maze,small,19,31,22,UCS,solved,76.0,76.0,1.0,1,68,223,232,7,0.4501
+maze,small,19,31,22,Greedy Best-First,solved,88.0,76.0,1.15789,0,80,109,120,11,0.172
+maze,small,19,31,22,A*,solved,76.0,76.0,1.0,1,68,167,172,10,0.3129
+maze,small,19,31,23,BFS,solved,44.0,44.0,1.0,1,36,188,194,9,0.3752
+maze,small,19,31,23,DFS,solved,44.0,44.0,1.0,1,36,36,44,8,0.0886
+maze,small,19,31,23,IDS,solved,44.0,44.0,1.0,1,36,3068,3310,8,4.4533
+maze,small,19,31,23,UCS,solved,44.0,44.0,1.0,1,36,191,198,10,0.4671
+maze,small,19,31,23,Greedy Best-First,solved,44.0,44.0,1.0,1,36,43,51,8,0.0799
+maze,small,19,31,23,A*,solved,44.0,44.0,1.0,1,36,99,103,9,0.1618
+maze,small,19,31,24,BFS,solved,25.0,25.0,1.0,1,25,107,114,8,0.1091
+maze,small,19,31,24,DFS,solved,69.0,25.0,2.76,0,61,254,258,11,0.2936
+maze,small,19,31,24,IDS,solved,25.0,25.0,1.0,1,25,1085,1213,4,1.9706
+maze,small,19,31,24,UCS,solved,25.0,25.0,1.0,1,25,93,101,7,0.2435
+maze,small,19,31,24,Greedy Best-First,solved,69.0,25.0,2.76,0,61,67,73,6,0.1309
+maze,small,19,31,24,A*,solved,25.0,25.0,1.0,1,25,42,47,5,0.2282
+maze,medium,37,53,0,BFS,solved,114.0,110.0,1.03636,0,90,952,956,20,1.7426
+maze,medium,37,53,0,DFS,solved,546.0,110.0,4.96364,0,404,559,615,56,3.2989
+maze,medium,37,53,0,IDS,solved,114.0,110.0,1.03636,0,90,91807,95515,20,94.987
+maze,medium,37,53,0,UCS,solved,110.0,110.0,1.0,1,94,902,918,19,1.2894
+maze,medium,37,53,0,Greedy Best-First,solved,138.0,110.0,1.25455,0,98,164,176,12,0.2495
+maze,medium,37,53,0,A*,solved,110.0,110.0,1.0,1,94,598,637,25,1.0781
+maze,medium,37,53,1,BFS,solved,111.0,101.0,1.09901,0,83,673,681,17,0.6428
+maze,medium,37,53,1,DFS,solved,417.0,101.0,4.12871,0,313,480,513,35,0.6057
+maze,medium,37,53,1,IDS,solved,111.0,101.0,1.09901,0,83,61778,64129,14,85.4847
+maze,medium,37,53,1,UCS,solved,101.0,101.0,1.0,1,85,655,666,18,1.496
+maze,medium,37,53,1,Greedy Best-First,solved,155.0,101.0,1.53465,0,103,116,139,23,0.3043
+maze,medium,37,53,1,A*,solved,101.0,101.0,1.0,1,85,475,508,22,1.1434
+maze,medium,37,53,2,BFS,solved,77.0,73.0,1.05479,0,57,617,633,17,0.9207
+maze,medium,37,53,2,DFS,solved,365.0,73.0,5.0,0,275,446,491,46,0.7068
+maze,medium,37,53,2,IDS,solved,77.0,73.0,1.05479,0,57,31941,33656,19,33.1642
+maze,medium,37,53,2,UCS,solved,73.0,73.0,1.0,1,57,604,619,17,0.8866
+maze,medium,37,53,2,Greedy Best-First,solved,121.0,73.0,1.65753,0,93,375,403,26,0.5861
+maze,medium,37,53,2,A*,solved,73.0,73.0,1.0,1,57,352,380,23,0.5693
+maze,medium,37,53,3,BFS,solved,66.0,66.0,1.0,1,54,372,383,13,0.3602
+maze,medium,37,53,3,DFS,solved,264.0,66.0,4.0,0,196,279,303,25,0.3221
+maze,medium,37,53,3,IDS,solved,66.0,66.0,1.0,1,54,18829,20012,10,18.7897
+maze,medium,37,53,3,UCS,solved,66.0,66.0,1.0,1,54,356,365,13,1.453
+maze,medium,37,53,3,Greedy Best-First,solved,66.0,66.0,1.0,1,54,70,87,17,0.297
+maze,medium,37,53,3,A*,solved,66.0,66.0,1.0,1,54,252,274,17,0.4406
+maze,medium,37,53,4,BFS,solved,136.0,136.0,1.0,1,98,865,872,21,0.8363
+maze,medium,37,53,4,DFS,solved,386.0,136.0,2.83824,0,284,444,474,36,0.5159
+maze,medium,37,53,4,IDS,solved,136.0,136.0,1.0,1,98,83436,86565,20,82.9205
+maze,medium,37,53,4,UCS,solved,136.0,136.0,1.0,1,98,888,901,23,1.3031
+maze,medium,37,53,4,Greedy Best-First,solved,180.0,136.0,1.32353,0,130,239,270,31,0.4026
+maze,medium,37,53,4,A*,solved,136.0,136.0,1.0,1,98,733,775,25,1.1645
+maze,medium,37,53,5,BFS,solved,127.0,127.0,1.0,1,85,746,757,21,0.7346
+maze,medium,37,53,5,DFS,solved,231.0,127.0,1.8189,0,173,239,256,18,0.2904
+maze,medium,37,53,5,IDS,solved,127.0,127.0,1.0,1,85,55539,57929,14,55.1324
+maze,medium,37,53,5,UCS,solved,127.0,127.0,1.0,1,85,786,797,23,1.4249
+maze,medium,37,53,5,Greedy Best-First,solved,231.0,127.0,1.8189,0,165,290,319,28,0.6602
+maze,medium,37,53,5,A*,solved,127.0,127.0,1.0,1,85,572,596,19,1.3777
+maze,medium,37,53,6,BFS,solved,134.0,134.0,1.0,1,100,817,823,21,1.2572
+maze,medium,37,53,6,DFS,solved,330.0,134.0,2.46269,0,244,315,340,25,0.6506
+maze,medium,37,53,6,IDS,solved,134.0,134.0,1.0,1,100,82961,86134,19,133.3586
+maze,medium,37,53,6,UCS,solved,134.0,134.0,1.0,1,100,806,816,23,1.2574
+maze,medium,37,53,6,Greedy Best-First,solved,244.0,134.0,1.8209,0,172,381,417,35,0.6358
+maze,medium,37,53,6,A*,solved,134.0,134.0,1.0,1,104,652,687,24,1.0392
+maze,medium,37,53,7,BFS,solved,68.0,66.0,1.0303,0,56,365,374,11,0.3625
+maze,medium,37,53,7,DFS,solved,534.0,66.0,8.09091,0,402,805,854,60,0.9236
+maze,medium,37,53,7,IDS,solved,68.0,66.0,1.0303,0,56,22584,23839,10,20.6913
+maze,medium,37,53,7,UCS,solved,66.0,66.0,1.0,1,58,362,371,14,0.5079
+maze,medium,37,53,7,Greedy Best-First,solved,94.0,66.0,1.42424,0,78,105,119,14,0.1655
+maze,medium,37,53,7,A*,solved,66.0,66.0,1.0,1,66,249,272,19,0.3902
+maze,medium,37,53,8,BFS,solved,92.0,92.0,1.0,1,74,776,787,22,0.7541
+maze,medium,37,53,8,DFS,solved,152.0,92.0,1.65217,0,122,134,155,22,0.1705
+maze,medium,37,53,8,IDS,solved,92.0,92.0,1.0,1,74,55511,58077,17,53.2011
+maze,medium,37,53,8,UCS,solved,92.0,92.0,1.0,1,74,747,769,19,1.1729
+maze,medium,37,53,8,Greedy Best-First,solved,112.0,92.0,1.21739,0,86,157,178,20,0.2577
+maze,medium,37,53,8,A*,solved,92.0,92.0,1.0,1,74,467,491,21,0.7661
+maze,medium,37,53,9,BFS,solved,92.0,90.0,1.02222,0,76,953,960,24,0.8984
+maze,medium,37,53,9,DFS,solved,260.0,90.0,2.88889,0,188,210,239,29,0.2518
+maze,medium,37,53,9,IDS,solved,92.0,90.0,1.02222,0,76,102244,106484,22,94.7554
+maze,medium,37,53,9,UCS,solved,90.0,90.0,1.0,1,76,917,930,25,1.3412
+maze,medium,37,53,9,Greedy Best-First,solved,106.0,90.0,1.17778,0,88,128,152,24,0.2142
+maze,medium,37,53,9,A*,solved,90.0,90.0,1.0,1,76,521,558,21,0.847
+maze,medium,37,53,10,BFS,solved,47.0,47.0,1.0,1,35,331,346,20,0.3311
+maze,medium,37,53,10,DFS,solved,533.0,47.0,11.34043,0,395,559,604,45,0.655
+maze,medium,37,53,10,IDS,solved,47.0,47.0,1.0,1,35,4398,4838,9,4.3587
+maze,medium,37,53,10,UCS,solved,47.0,47.0,1.0,1,35,339,357,20,0.4823
+maze,medium,37,53,10,Greedy Best-First,solved,47.0,47.0,1.0,1,35,188,204,15,0.2865
+maze,medium,37,53,10,A*,solved,47.0,47.0,1.0,1,35,85,95,13,0.1379
+maze,medium,37,53,11,BFS,solved,93.0,93.0,1.0,1,69,489,505,21,0.4663
+maze,medium,37,53,11,DFS,solved,147.0,93.0,1.58065,0,119,152,166,18,0.1831
+maze,medium,37,53,11,IDS,solved,93.0,93.0,1.0,1,69,28817,30336,13,27.7741
+maze,medium,37,53,11,UCS,solved,93.0,93.0,1.0,1,69,510,526,20,0.7348
+maze,medium,37,53,11,Greedy Best-First,solved,93.0,93.0,1.0,1,69,76,93,17,0.1321
+maze,medium,37,53,11,A*,solved,93.0,93.0,1.0,1,69,282,309,23,0.4563
+maze,medium,37,53,12,BFS,solved,163.0,149.0,1.09396,0,111,841,854,19,0.7931
+maze,medium,37,53,12,DFS,solved,175.0,149.0,1.1745,0,119,938,954,59,2.057
+maze,medium,37,53,12,IDS,solved,163.0,149.0,1.09396,0,111,190921,196292,21,291.0058
+maze,medium,37,53,12,UCS,solved,149.0,149.0,1.0,1,121,911,928,18,1.3081
+maze,medium,37,53,12,Greedy Best-First,solved,163.0,149.0,1.09396,0,111,196,211,15,0.3024
+maze,medium,37,53,12,A*,solved,149.0,149.0,1.0,1,121,679,718,22,1.103
+maze,medium,37,53,13,BFS,solved,78.0,78.0,1.0,1,62,451,467,18,0.439
+maze,medium,37,53,13,DFS,solved,328.0,78.0,4.20513,0,254,417,450,33,0.4911
+maze,medium,37,53,13,IDS,solved,78.0,78.0,1.0,1,62,21138,22273,14,20.4789
+maze,medium,37,53,13,UCS,solved,78.0,78.0,1.0,1,62,447,464,18,0.6327
+maze,medium,37,53,13,Greedy Best-First,solved,78.0,78.0,1.0,1,62,74,84,10,0.121
+maze,medium,37,53,13,A*,solved,78.0,78.0,1.0,1,62,266,280,14,0.4089
+maze,medium,37,53,14,BFS,solved,101.0,101.0,1.0,1,75,630,638,20,0.6355
+maze,medium,37,53,14,DFS,solved,429.0,101.0,4.24752,0,311,457,492,36,0.5364
+maze,medium,37,53,14,IDS,solved,101.0,101.0,1.0,1,75,30943,32541,15,28.2515
+maze,medium,37,53,14,UCS,solved,101.0,101.0,1.0,1,75,647,659,18,0.9452
+maze,medium,37,53,14,Greedy Best-First,solved,129.0,101.0,1.27723,0,95,142,163,21,0.2314
+maze,medium,37,53,14,A*,solved,101.0,101.0,1.0,1,75,405,430,30,0.6621
+maze,medium,37,53,15,BFS,solved,72.0,66.0,1.09091,0,48,504,517,17,0.4896
+maze,medium,37,53,15,DFS,solved,76.0,66.0,1.15152,0,58,60,72,12,0.0857
+maze,medium,37,53,15,IDS,solved,72.0,66.0,1.09091,0,48,15358,16483,15,14.3045
+maze,medium,37,53,15,UCS,solved,66.0,66.0,1.0,1,54,579,600,19,0.8314
+maze,medium,37,53,15,Greedy Best-First,solved,72.0,66.0,1.09091,0,54,58,72,14,0.1086
+maze,medium,37,53,15,A*,solved,66.0,66.0,1.0,1,54,343,369,23,0.562
+maze,medium,37,53,16,BFS,solved,164.0,144.0,1.13889,0,116,931,940,17,0.8863
+maze,medium,37,53,16,DFS,solved,414.0,144.0,2.875,0,322,448,492,45,0.5238
+maze,medium,37,53,16,IDS,solved,164.0,144.0,1.13889,0,116,248279,254769,22,228.6072
+maze,medium,37,53,16,UCS,solved,144.0,144.0,1.0,1,120,931,949,18,1.7181
+maze,medium,37,53,16,Greedy Best-First,solved,196.0,144.0,1.36111,0,144,250,270,18,0.387
+maze,medium,37,53,16,A*,solved,144.0,144.0,1.0,1,120,617,651,18,1.0912
+maze,medium,37,53,17,BFS,solved,57.0,57.0,1.0,1,43,499,514,18,0.4934
+maze,medium,37,53,17,DFS,solved,111.0,57.0,1.94737,0,77,777,789,53,0.8605
+maze,medium,37,53,17,IDS,solved,57.0,57.0,1.0,1,43,13027,13926,13,13.1387
+maze,medium,37,53,17,UCS,solved,57.0,57.0,1.0,1,43,515,533,20,0.994
+maze,medium,37,53,17,Greedy Best-First,solved,115.0,57.0,2.01754,0,85,100,113,13,0.1745
+maze,medium,37,53,17,A*,solved,57.0,57.0,1.0,1,43,217,233,15,0.3681
+maze,medium,37,53,18,BFS,solved,169.0,147.0,1.14966,0,119,926,934,16,0.9247
+maze,medium,37,53,18,DFS,solved,359.0,147.0,2.44218,0,273,401,440,41,0.5014
+maze,medium,37,53,18,IDS,solved,169.0,147.0,1.14966,0,119,162695,167294,21,286.5619
+maze,medium,37,53,18,UCS,solved,147.0,147.0,1.0,1,125,817,833,16,1.1645
+maze,medium,37,53,18,Greedy Best-First,solved,189.0,147.0,1.28571,0,131,204,225,20,0.322
+maze,medium,37,53,18,A*,solved,147.0,147.0,1.0,1,125,649,681,19,1.0348
+maze,medium,37,53,19,BFS,solved,168.0,168.0,1.0,1,120,834,838,15,0.8662
+maze,medium,37,53,19,DFS,solved,220.0,168.0,1.30952,0,168,222,238,17,0.264
+maze,medium,37,53,19,IDS,solved,168.0,168.0,1.0,1,120,148483,153242,19,149.9777
+maze,medium,37,53,19,UCS,solved,168.0,168.0,1.0,1,120,920,933,15,1.3843
+maze,medium,37,53,19,Greedy Best-First,solved,210.0,168.0,1.25,0,150,348,367,23,0.543
+maze,medium,37,53,19,A*,solved,168.0,168.0,1.0,1,120,744,779,16,1.1794
+maze,medium,37,53,20,BFS,solved,66.0,62.0,1.06452,0,50,590,603,21,0.6715
+maze,medium,37,53,20,DFS,solved,86.0,62.0,1.3871,0,62,62,71,9,0.0907
+maze,medium,37,53,20,IDS,solved,66.0,62.0,1.06452,0,50,18356,19640,14,20.0694
+maze,medium,37,53,20,UCS,solved,62.0,62.0,1.0,1,50,550,571,21,1.5193
+maze,medium,37,53,20,Greedy Best-First,solved,86.0,62.0,1.3871,0,62,62,71,9,0.1387
+maze,medium,37,53,20,A*,solved,62.0,62.0,1.0,1,50,156,171,17,0.3353
+maze,medium,37,53,21,BFS,solved,122.0,118.0,1.0339,0,94,913,925,17,1.1318
+maze,medium,37,53,21,DFS,solved,418.0,118.0,3.54237,0,328,464,509,45,0.6775
+maze,medium,37,53,21,IDS,solved,122.0,118.0,1.0339,0,94,164998,170780,22,178.4665
+maze,medium,37,53,21,UCS,solved,118.0,118.0,1.0,1,94,855,873,18,1.2674
+maze,medium,37,53,21,Greedy Best-First,solved,212.0,118.0,1.79661,0,148,241,267,26,0.3912
+maze,medium,37,53,21,A*,solved,118.0,118.0,1.0,1,94,639,677,19,1.0482
+maze,medium,37,53,22,BFS,solved,37.0,37.0,1.0,1,37,268,275,12,0.2669
+maze,medium,37,53,22,DFS,solved,523.0,37.0,14.13514,0,385,591,631,40,0.6933
+maze,medium,37,53,22,IDS,solved,37.0,37.0,1.0,1,37,4457,4834,6,4.269
+maze,medium,37,53,22,UCS,solved,37.0,37.0,1.0,1,37,211,221,14,0.3033
+maze,medium,37,53,22,Greedy Best-First,solved,49.0,37.0,1.32432,0,45,53,69,16,0.0964
+maze,medium,37,53,22,A*,solved,37.0,37.0,1.0,1,37,64,78,14,0.1105
+maze,medium,37,53,23,BFS,solved,121.0,109.0,1.11009,0,75,792,806,19,0.8308
+maze,medium,37,53,23,DFS,solved,125.0,109.0,1.14679,0,89,203,224,24,0.2401
+maze,medium,37,53,23,IDS,solved,121.0,109.0,1.11009,0,75,57455,59978,21,59.4334
+maze,medium,37,53,23,UCS,solved,109.0,109.0,1.0,1,87,891,913,18,1.8188
+maze,medium,37,53,23,Greedy Best-First,solved,125.0,109.0,1.14679,0,89,117,139,22,0.221
+maze,medium,37,53,23,A*,solved,109.0,109.0,1.0,1,87,696,729,23,1.9138
+maze,medium,37,53,24,BFS,solved,139.0,135.0,1.02963,0,107,845,852,18,2.7815
+maze,medium,37,53,24,DFS,solved,463.0,135.0,3.42963,0,337,738,777,48,0.9336
+maze,medium,37,53,24,IDS,solved,139.0,135.0,1.02963,0,107,140985,145309,16,178.5622
+maze,medium,37,53,24,UCS,solved,135.0,135.0,1.0,1,111,811,824,19,2.0502
+maze,medium,37,53,24,Greedy Best-First,solved,177.0,135.0,1.31111,0,147,256,284,28,0.6968
+maze,medium,37,53,24,A*,solved,135.0,135.0,1.0,1,111,697,732,18,2.1022
+maze,large,57,79,0,BFS,solved,165.0,165.0,1.0,1,145,1574,1596,33,1.7237
+maze,large,57,79,0,DFS,solved,563.0,165.0,3.41212,0,449,1165,1219,71,1.3718
+maze,large,57,79,0,IDS,solved,165.0,165.0,1.0,1,145,333821,341881,20,920.7004
+maze,large,57,79,0,UCS,solved,165.0,165.0,1.0,1,145,1399,1426,27,2.1324
+maze,large,57,79,0,Greedy Best-First,solved,181.0,165.0,1.09697,0,153,327,355,28,0.6001
+maze,large,57,79,0,A*,solved,165.0,165.0,1.0,1,145,957,1000,25,2.1686
+maze,large,57,79,1,BFS,solved,93.0,93.0,1.0,1,73,936,951,23,1.8994
+maze,large,57,79,1,DFS,solved,359.0,93.0,3.86022,0,295,1947,1982,74,5.9692
+maze,large,57,79,1,IDS,solved,93.0,93.0,1.0,1,73,73363,77083,15,208.9207
+maze,large,57,79,1,UCS,solved,93.0,93.0,1.0,1,73,1008,1027,25,7.6248
+maze,large,57,79,1,Greedy Best-First,solved,255.0,93.0,2.74194,0,195,360,380,23,1.9935
+maze,large,57,79,1,A*,solved,93.0,93.0,1.0,1,73,432,460,17,2.4659
+maze,large,57,79,2,BFS,solved,99.0,95.0,1.04211,0,87,875,894,23,3.6379
+maze,large,57,79,2,DFS,solved,131.0,95.0,1.37895,0,111,2212,2231,118,12.7664
+maze,large,57,79,2,IDS,solved,99.0,95.0,1.04211,0,87,67840,70664,16,125.7326
+maze,large,57,79,2,UCS,solved,95.0,95.0,1.0,1,87,768,786,19,1.4672
+maze,large,57,79,2,Greedy Best-First,solved,123.0,95.0,1.29474,0,103,154,182,27,0.3332
+maze,large,57,79,2,A*,solved,95.0,95.0,1.0,1,87,412,443,26,0.8187
+maze,large,57,79,3,BFS,solved,189.0,189.0,1.0,1,165,1893,1917,27,1.9445
+maze,large,57,79,3,DFS,solved,875.0,189.0,4.62963,0,707,1439,1527,91,1.6359
+maze,large,57,79,3,IDS,solved,189.0,189.0,1.0,1,165,628823,643864,25,840.1686
+maze,large,57,79,3,UCS,solved,189.0,189.0,1.0,1,165,1891,1916,30,3.3846
+maze,large,57,79,3,Greedy Best-First,solved,251.0,189.0,1.32804,0,211,296,327,31,0.4784
+maze,large,57,79,3,A*,solved,189.0,189.0,1.0,1,165,1382,1456,46,2.3326
+maze,large,57,79,4,BFS,solved,96.0,96.0,1.0,1,76,1196,1218,30,1.3403
+maze,large,57,79,4,DFS,solved,112.0,96.0,1.16667,0,88,100,116,17,0.135
+maze,large,57,79,4,IDS,solved,96.0,96.0,1.0,1,76,71661,75788,16,69.8624
+maze,large,57,79,4,UCS,solved,96.0,96.0,1.0,1,76,1264,1299,34,2.1442
+maze,large,57,79,4,Greedy Best-First,solved,128.0,96.0,1.33333,0,104,129,151,22,0.2221
+maze,large,57,79,4,A*,solved,96.0,96.0,1.0,1,76,641,700,47,1.0713
+maze,large,57,79,5,BFS,solved,110.0,98.0,1.12245,0,86,1034,1058,27,1.022
+maze,large,57,79,5,DFS,solved,1028.0,98.0,10.4898,0,844,1421,1532,111,1.6578
+maze,large,57,79,5,IDS,solved,110.0,98.0,1.12245,0,86,83203,86922,21,78.5574
+maze,large,57,79,5,UCS,solved,98.0,98.0,1.0,1,90,993,1019,30,1.4694
+maze,large,57,79,5,Greedy Best-First,solved,246.0,98.0,2.5102,0,206,417,449,32,0.7135
+maze,large,57,79,5,A*,solved,98.0,98.0,1.0,1,90,556,590,23,0.9121
+maze,large,57,79,6,BFS,solved,197.0,193.0,1.02073,0,157,2217,2227,25,2.1199
+maze,large,57,79,6,DFS,solved,347.0,193.0,1.79793,0,307,2091,2130,118,2.4535
+maze,large,57,79,6,IDS,solved,197.0,193.0,1.02073,0,157,909391,929393,26,1296.0474
+maze,large,57,79,6,UCS,solved,193.0,193.0,1.0,1,161,2258,2272,28,8.1563
+maze,large,57,79,6,Greedy Best-First,solved,233.0,193.0,1.20725,0,201,482,515,32,1.8271
+maze,large,57,79,6,A*,solved,193.0,193.0,1.0,1,161,2027,2113,40,7.4802
+maze,large,57,79,7,BFS,solved,96.0,96.0,1.0,1,84,1082,1102,27,2.616
+maze,large,57,79,7,DFS,solved,606.0,96.0,6.3125,0,498,1077,1146,69,4.094
+maze,large,57,79,7,IDS,solved,96.0,96.0,1.0,1,84,128147,133933,17,199.8144
+maze,large,57,79,7,UCS,solved,96.0,96.0,1.0,1,84,1085,1107,26,1.9516
+maze,large,57,79,7,Greedy Best-First,solved,108.0,96.0,1.125,0,88,117,140,23,0.1989
+maze,large,57,79,7,A*,solved,96.0,96.0,1.0,1,84,546,585,25,0.8913
+maze,large,57,79,8,BFS,solved,127.0,123.0,1.03252,0,99,1549,1565,32,1.507
+maze,large,57,79,8,DFS,solved,447.0,123.0,3.63415,0,355,549,605,56,1.0231
+maze,large,57,79,8,IDS,solved,127.0,123.0,1.03252,0,99,296005,306478,23,434.0676
+maze,large,57,79,8,UCS,solved,123.0,123.0,1.0,1,99,1611,1629,33,2.9764
+maze,large,57,79,8,Greedy Best-First,solved,179.0,123.0,1.45528,0,143,238,259,20,0.4621
+maze,large,57,79,8,A*,solved,123.0,123.0,1.0,1,99,1164,1214,35,2.5148
+maze,large,57,79,9,BFS,solved,160.0,160.0,1.0,1,132,2110,2128,33,2.263
+maze,large,57,79,9,DFS,solved,856.0,160.0,5.35,0,664,1994,2072,108,2.2908
+maze,large,57,79,9,IDS,solved,160.0,160.0,1.0,1,132,553528,569278,26,683.6647
+maze,large,57,79,9,UCS,solved,160.0,160.0,1.0,1,132,2166,2185,39,5.6596
+maze,large,57,79,9,Greedy Best-First,solved,208.0,160.0,1.3,0,176,392,432,40,1.3656
+maze,large,57,79,9,A*,solved,160.0,160.0,1.0,1,132,1593,1673,38,4.3553
+open,small,20,32,0,BFS,solved,27.0,19.0,1.42105,0,19,334,359,27,1.229
+open,small,20,32,0,DFS,solved,147.0,19.0,7.73684,0,135,359,449,130,1.0377
+open,small,20,32,0,IDS,solved,27.0,19.0,1.42105,0,19,5292,6338,19,11.7888
+open,small,20,32,0,UCS,solved,19.0,19.0,1.0,1,19,313,340,29,0.8236
+open,small,20,32,0,Greedy Best-First,solved,29.0,19.0,1.52632,0,23,27,52,25,0.1036
+open,small,20,32,0,A*,solved,19.0,19.0,1.0,1,19,34,69,35,0.1324
+open,small,20,32,1,BFS,solved,27.0,21.0,1.28571,0,21,316,338,33,0.4977
+open,small,20,32,1,DFS,solved,75.0,21.0,3.57143,0,67,99,147,48,0.1896
+open,small,20,32,1,IDS,solved,27.0,21.0,1.28571,0,21,4698,5545,24,9.0918
+open,small,20,32,1,UCS,solved,21.0,21.0,1.0,1,21,287,319,39,0.7428
+open,small,20,32,1,Greedy Best-First,solved,33.0,21.0,1.57143,0,27,37,68,31,0.1314
+open,small,20,32,1,A*,solved,21.0,21.0,1.0,1,21,35,64,27,0.1199
+open,small,20,32,2,BFS,solved,35.0,35.0,1.0,1,35,447,457,24,0.4914
+open,small,20,32,2,DFS,solved,199.0,35.0,5.68571,0,179,316,430,122,0.4506
+open,small,20,32,2,IDS,solved,35.0,35.0,1.0,1,35,26049,28856,32,35.0229
+open,small,20,32,2,UCS,solved,35.0,35.0,1.0,1,35,438,456,26,0.7687
+open,small,20,32,2,Greedy Best-First,solved,83.0,35.0,2.37143,0,57,80,138,58,0.2044
+open,small,20,32,2,A*,solved,35.0,35.0,1.0,1,35,114,189,75,0.501
+open,small,20,32,3,BFS,solved,36.0,28.0,1.28571,0,22,322,340,28,0.4401
+open,small,20,32,3,DFS,solved,36.0,28.0,1.28571,0,22,461,486,112,1.0953
+open,small,20,32,3,IDS,solved,36.0,28.0,1.28571,0,22,5610,6596,26,10.9807
+open,small,20,32,3,UCS,solved,28.0,28.0,1.0,1,22,305,329,30,0.6073
+open,small,20,32,3,Greedy Best-First,solved,36.0,28.0,1.28571,0,22,22,50,28,0.1255
+open,small,20,32,3,A*,solved,28.0,28.0,1.0,1,22,27,53,26,0.1266
+open,small,20,32,4,BFS,solved,35.0,33.0,1.06061,0,29,407,417,23,0.5737
+open,small,20,32,4,DFS,solved,177.0,33.0,5.36364,0,143,258,359,101,0.4113
+open,small,20,32,4,IDS,solved,35.0,33.0,1.06061,0,29,16710,18702,31,48.1272
+open,small,20,32,4,UCS,solved,33.0,33.0,1.0,1,31,438,446,25,2.8726
+open,small,20,32,4,Greedy Best-First,solved,47.0,33.0,1.42424,0,33,43,83,40,0.1348
+open,small,20,32,4,A*,solved,33.0,33.0,1.0,1,31,155,234,71,0.992
+open,small,20,32,5,BFS,solved,24.0,24.0,1.0,1,24,295,308,21,1.9353
+open,small,20,32,5,DFS,solved,66.0,24.0,2.75,0,60,108,146,38,0.845
+open,small,20,32,5,IDS,solved,24.0,24.0,1.0,1,24,7501,8658,24,28.9862
+open,small,20,32,5,UCS,solved,24.0,24.0,1.0,1,24,291,307,21,1.0852
+open,small,20,32,5,Greedy Best-First,solved,38.0,24.0,1.58333,0,38,52,83,31,0.3944
+open,small,20,32,5,A*,solved,24.0,24.0,1.0,1,24,71,116,45,0.7078
+open,small,20,32,6,BFS,solved,18.0,18.0,1.0,1,18,243,254,24,1.0131
+open,small,20,32,6,DFS,solved,108.0,18.0,6.0,0,102,374,448,125,1.4406
+open,small,20,32,6,IDS,solved,18.0,18.0,1.0,1,18,3018,3668,17,17.9163
+open,small,20,32,6,UCS,solved,18.0,18.0,1.0,1,18,242,254,24,1.0028
+open,small,20,32,6,Greedy Best-First,solved,20.0,18.0,1.11111,0,20,20,49,29,0.1945
+open,small,20,32,6,A*,solved,18.0,18.0,1.0,1,18,27,61,34,0.3515
+open,small,20,32,7,BFS,solved,30.0,24.0,1.25,0,18,345,371,31,1.4558
+open,small,20,32,7,DFS,solved,238.0,24.0,9.91667,0,202,316,435,123,1.6758
+open,small,20,32,7,IDS,solved,30.0,24.0,1.25,0,18,4961,5996,18,18.3942
+open,small,20,32,7,UCS,solved,24.0,24.0,1.0,1,24,437,457,34,3.2198
+open,small,20,32,7,Greedy Best-First,solved,30.0,24.0,1.25,0,18,22,42,20,0.0952
+open,small,20,32,7,A*,solved,24.0,24.0,1.0,1,24,96,143,43,0.5765
+open,small,20,32,8,BFS,solved,32.0,24.0,1.33333,0,24,353,378,28,1.2749
+open,small,20,32,8,DFS,solved,242.0,24.0,10.08333,0,206,323,442,127,1.5471
+open,small,20,32,8,IDS,solved,32.0,24.0,1.33333,0,24,8646,10073,17,30.435
+open,small,20,32,8,UCS,solved,24.0,24.0,1.0,1,24,322,354,31,1.5476
+open,small,20,32,8,Greedy Best-First,solved,52.0,24.0,2.16667,0,28,34,67,33,0.306
+open,small,20,32,8,A*,solved,24.0,24.0,1.0,1,24,26,55,29,0.2572
+open,small,20,32,9,BFS,solved,29.0,19.0,1.52632,0,19,205,223,20,0.7752
+open,small,20,32,9,DFS,solved,177.0,19.0,9.31579,0,161,234,346,114,1.977
+open,small,20,32,9,IDS,solved,29.0,19.0,1.52632,0,19,2618,3187,25,13.4978
+open,small,20,32,9,UCS,solved,19.0,19.0,1.0,1,19,191,208,25,1.2183
+open,small,20,32,9,Greedy Best-First,solved,19.0,19.0,1.0,1,19,19,39,20,0.1782
+open,small,20,32,9,A*,solved,19.0,19.0,1.0,1,19,23,39,16,0.1756
+open,small,20,32,10,BFS,solved,35.0,31.0,1.12903,0,29,459,464,28,2.7735
+open,small,20,32,10,DFS,solved,227.0,31.0,7.32258,0,195,333,455,128,2.373
+open,small,20,32,10,IDS,solved,35.0,31.0,1.12903,0,29,19766,22301,23,79.6002
+open,small,20,32,10,UCS,solved,31.0,31.0,1.0,1,29,437,454,32,2.3255
+open,small,20,32,10,Greedy Best-First,solved,57.0,31.0,1.83871,0,39,46,78,32,0.574
+open,small,20,32,10,A*,solved,31.0,31.0,1.0,1,29,122,173,49,0.972
+open,small,20,32,11,BFS,solved,20.0,20.0,1.0,1,20,355,371,33,1.6014
+open,small,20,32,11,DFS,solved,64.0,20.0,3.2,0,64,439,482,128,1.9139
+open,small,20,32,11,IDS,solved,20.0,20.0,1.0,1,20,7022,8365,21,28.8075
+open,small,20,32,11,UCS,solved,20.0,20.0,1.0,1,20,354,371,35,2.4665
+open,small,20,32,11,Greedy Best-First,solved,20.0,20.0,1.0,1,20,23,54,31,0.2253
+open,small,20,32,11,A*,solved,20.0,20.0,1.0,1,20,23,54,31,0.3048
+open,small,20,32,12,BFS,solved,25.0,25.0,1.0,1,25,280,297,21,1.0056
+open,small,20,32,12,DFS,solved,55.0,25.0,2.2,0,49,95,127,32,0.895
+open,small,20,32,12,IDS,solved,25.0,25.0,1.0,1,25,6597,7634,23,27.2818
+open,small,20,32,12,UCS,solved,25.0,25.0,1.0,1,25,278,295,21,1.7163
+open,small,20,32,12,Greedy Best-First,solved,27.0,25.0,1.08,0,27,47,72,25,0.3494
+open,small,20,32,12,A*,solved,25.0,25.0,1.0,1,25,46,77,31,0.3429
+open,small,20,32,13,BFS,solved,32.0,26.0,1.23077,0,26,341,358,24,1.4291
+open,small,20,32,13,DFS,solved,32.0,26.0,1.23077,0,26,32,56,24,0.2038
+open,small,20,32,13,IDS,solved,32.0,26.0,1.23077,0,26,11666,13285,25,49.1186
+open,small,20,32,13,UCS,solved,26.0,26.0,1.0,1,26,340,359,32,2.2796
+open,small,20,32,13,Greedy Best-First,solved,32.0,26.0,1.23077,0,26,26,55,29,0.2274
+open,small,20,32,13,A*,solved,26.0,26.0,1.0,1,26,71,121,50,0.6833
+open,small,20,32,14,BFS,solved,20.0,20.0,1.0,1,20,398,420,32,2.0486
+open,small,20,32,14,DFS,solved,26.0,20.0,1.3,0,26,29,49,20,0.2392
+open,small,20,32,14,IDS,solved,20.0,20.0,1.0,1,20,6845,8222,20,27.6691
+open,small,20,32,14,UCS,solved,20.0,20.0,1.0,1,20,377,407,36,2.0944
+open,small,20,32,14,Greedy Best-First,solved,26.0,20.0,1.3,0,26,28,49,21,0.2231
+open,small,20,32,14,A*,solved,20.0,20.0,1.0,1,20,46,83,37,0.3561
+open,small,20,32,15,BFS,solved,36.0,34.0,1.05882,0,30,407,417,24,1.9371
+open,small,20,32,15,DFS,solved,170.0,34.0,5.0,0,146,288,380,92,1.345
+open,small,20,32,15,IDS,solved,36.0,34.0,1.05882,0,30,17516,19545,32,71.3008
+open,small,20,32,15,UCS,solved,34.0,34.0,1.0,1,32,438,446,24,2.3326
+open,small,20,32,15,Greedy Best-First,solved,50.0,34.0,1.47059,0,36,46,89,43,0.3706
+open,small,20,32,15,A*,solved,34.0,34.0,1.0,1,32,168,249,86,1.3543
+open,small,20,32,16,BFS,solved,36.0,32.0,1.125,0,30,456,463,34,2.0081
+open,small,20,32,16,DFS,solved,44.0,32.0,1.375,0,36,40,69,29,0.2452
+open,small,20,32,16,IDS,solved,36.0,32.0,1.125,0,30,15563,17678,29,62.8232
+open,small,20,32,16,UCS,solved,32.0,32.0,1.0,1,32,463,471,40,3.8005
+open,small,20,32,16,Greedy Best-First,solved,44.0,32.0,1.375,0,36,43,70,27,0.3023
+open,small,20,32,16,A*,solved,32.0,32.0,1.0,1,32,122,177,59,0.9012
+open,small,20,32,17,BFS,solved,29.0,29.0,1.0,1,29,338,358,22,1.4065
+open,small,20,32,17,DFS,solved,173.0,29.0,5.96552,0,153,384,475,122,1.8542
+open,small,20,32,17,IDS,solved,29.0,29.0,1.0,1,29,8960,10306,19,36.2686
+open,small,20,32,17,UCS,solved,29.0,29.0,1.0,1,29,329,348,22,1.9859
+open,small,20,32,17,Greedy Best-First,solved,33.0,29.0,1.13793,0,33,44,77,33,0.3331
+open,small,20,32,17,A*,solved,29.0,29.0,1.0,1,29,47,84,37,0.3625
+open,small,20,32,18,BFS,solved,31.0,25.0,1.24,0,21,321,341,31,1.6526
+open,small,20,32,18,DFS,solved,113.0,25.0,4.52,0,95,139,210,72,1.0979
+open,small,20,32,18,IDS,solved,31.0,25.0,1.24,0,21,5128,6062,27,22.158
+open,small,20,32,18,UCS,solved,25.0,25.0,1.0,1,21,235,256,26,1.4228
+open,small,20,32,18,Greedy Best-First,solved,43.0,25.0,1.72,0,27,38,71,33,0.3064
+open,small,20,32,18,A*,solved,25.0,25.0,1.0,1,21,40,72,30,0.3114
+open,small,20,32,19,BFS,solved,31.0,31.0,1.0,1,31,474,479,34,3.378
+open,small,20,32,19,DFS,solved,127.0,31.0,4.09677,0,113,400,476,91,2.7017
+open,small,20,32,19,IDS,solved,31.0,31.0,1.0,1,31,23945,26723,26,101.5978
+open,small,20,32,19,UCS,solved,31.0,31.0,1.0,1,31,472,481,34,3.7337
+open,small,20,32,19,Greedy Best-First,solved,57.0,31.0,1.83871,0,37,44,79,35,0.5679
+open,small,20,32,19,A*,solved,31.0,31.0,1.0,1,31,86,130,44,1.257
+open,small,20,32,20,BFS,solved,18.0,18.0,1.0,1,18,219,242,23,1.2508
+open,small,20,32,20,DFS,solved,182.0,18.0,10.11111,0,152,237,331,94,1.2876
+open,small,20,32,20,IDS,solved,18.0,18.0,1.0,1,18,2529,3116,14,10.8857
+open,small,20,32,20,UCS,solved,18.0,18.0,1.0,1,18,218,242,24,1.3796
+open,small,20,32,20,Greedy Best-First,solved,18.0,18.0,1.0,1,18,23,43,20,0.372
+open,small,20,32,20,A*,solved,18.0,18.0,1.0,1,18,23,43,20,0.331
+open,small,20,32,21,BFS,solved,35.0,29.0,1.2069,0,29,438,448,33,1.6111
+open,small,20,32,21,DFS,solved,49.0,29.0,1.68966,0,43,443,482,101,2.9096
+open,small,20,32,21,IDS,solved,35.0,29.0,1.2069,0,29,11664,13367,35,50.0437
+open,small,20,32,21,UCS,solved,29.0,29.0,1.0,1,29,435,448,37,3.3277
+open,small,20,32,21,Greedy Best-First,solved,31.0,29.0,1.06897,0,31,37,74,37,0.3151
+open,small,20,32,21,A*,solved,29.0,29.0,1.0,1,29,72,109,35,0.5114
+open,small,20,32,22,BFS,solved,24.0,24.0,1.0,1,24,184,202,19,0.6645
+open,small,20,32,22,DFS,solved,154.0,24.0,6.41667,0,142,200,298,98,1.0571
+open,small,20,32,22,IDS,solved,24.0,24.0,1.0,1,24,2163,2594,23,8.4447
+open,small,20,32,22,UCS,solved,24.0,24.0,1.0,1,24,170,193,26,1.3594
+open,small,20,32,22,Greedy Best-First,solved,26.0,24.0,1.08333,0,26,29,54,25,0.2529
+open,small,20,32,22,A*,solved,24.0,24.0,1.0,1,24,35,62,27,0.2931
+open,small,20,32,23,BFS,solved,22.0,22.0,1.0,1,22,365,389,31,1.8582
+open,small,20,32,23,DFS,solved,78.0,22.0,3.54545,0,78,432,482,124,1.9257
+open,small,20,32,23,IDS,solved,22.0,22.0,1.0,1,22,6671,7861,19,29.0009
+open,small,20,32,23,UCS,solved,22.0,22.0,1.0,1,22,342,368,34,2.0077
+open,small,20,32,23,Greedy Best-First,solved,24.0,22.0,1.09091,0,24,25,52,27,0.2271
+open,small,20,32,23,A*,solved,22.0,22.0,1.0,1,22,32,61,29,0.2576
+open,small,20,32,24,BFS,solved,41.0,31.0,1.32258,0,29,424,439,31,1.5685
+open,small,20,32,24,DFS,solved,59.0,31.0,1.90323,0,39,64,98,39,0.3195
+open,small,20,32,24,IDS,solved,41.0,31.0,1.32258,0,29,13527,15341,32,56.6608
+open,small,20,32,24,UCS,solved,31.0,31.0,1.0,1,31,418,435,35,3.2939
+open,small,20,32,24,Greedy Best-First,solved,43.0,31.0,1.3871,0,31,31,66,35,0.3164
+open,small,20,32,24,A*,solved,31.0,31.0,1.0,1,31,54,100,46,0.9349
+open,medium,37,53,0,BFS,solved,59.0,59.0,1.0,1,59,1356,1378,42,10.2835
+open,medium,37,53,0,DFS,solved,169.0,59.0,2.86441,0,143,172,267,95,1.182
+open,medium,37,53,0,IDS,solved,59.0,59.0,1.0,1,59,244688,259801,50,485.493
+open,medium,37,53,0,UCS,solved,59.0,59.0,1.0,1,59,1298,1326,40,2.0473
+open,medium,37,53,0,Greedy Best-First,solved,83.0,59.0,1.40678,0,69,103,163,60,0.2261
+open,medium,37,53,0,A*,solved,59.0,59.0,1.0,1,59,252,363,99,0.5421
+open,medium,37,53,1,BFS,solved,55.0,55.0,1.0,1,55,1019,1043,40,1.3231
+open,medium,37,53,1,DFS,solved,573.0,55.0,10.41818,0,463,687,979,294,1.1539
+open,medium,37,53,1,IDS,solved,55.0,55.0,1.0,1,55,126081,135340,35,288.2535
+open,medium,37,53,1,UCS,solved,55.0,55.0,1.0,1,55,908,932,42,4.6051
+open,medium,37,53,1,Greedy Best-First,solved,93.0,55.0,1.69091,0,73,91,157,66,0.5456
+open,medium,37,53,1,A*,solved,55.0,55.0,1.0,1,55,219,337,118,1.4938
+open,medium,37,53,2,BFS,solved,48.0,48.0,1.0,1,48,1024,1050,35,2.6243
+open,medium,37,53,2,DFS,solved,484.0,48.0,10.08333,0,392,1131,1395,337,3.775
+open,medium,37,53,2,IDS,solved,48.0,48.0,1.0,1,48,122781,131639,44,281.705
+open,medium,37,53,2,UCS,solved,48.0,48.0,1.0,1,48,968,996,33,3.9481
+open,medium,37,53,2,Greedy Best-First,solved,84.0,48.0,1.75,0,52,66,126,60,0.4138
+open,medium,37,53,2,A*,solved,48.0,48.0,1.0,1,48,224,325,82,1.192
+open,medium,37,53,3,BFS,solved,34.0,34.0,1.0,1,34,652,673,34,2.0573
+open,medium,37,53,3,DFS,solved,602.0,34.0,17.70588,0,480,1097,1407,411,4.2678
+open,medium,37,53,3,IDS,solved,34.0,34.0,1.0,1,34,28886,32431,36,53.5081
+open,medium,37,53,3,UCS,solved,34.0,34.0,1.0,1,34,617,638,36,2.1933
+open,medium,37,53,3,Greedy Best-First,solved,36.0,34.0,1.05882,0,36,38,81,43,0.1674
+open,medium,37,53,3,A*,solved,34.0,34.0,1.0,1,34,128,175,55,0.449
+open,medium,37,53,4,BFS,solved,86.0,68.0,1.26471,0,58,1225,1252,36,3.2351
+open,medium,37,53,4,DFS,solved,202.0,68.0,2.97059,0,164,200,304,104,0.7078
+open,medium,37,53,4,IDS,solved,86.0,68.0,1.26471,0,58,226954,240422,52,308.563
+open,medium,37,53,4,UCS,solved,68.0,68.0,1.0,1,64,1378,1412,37,2.2722
+open,medium,37,53,4,Greedy Best-First,solved,76.0,68.0,1.11765,0,68,89,148,59,0.2022
+open,medium,37,53,4,A*,solved,68.0,68.0,1.0,1,64,643,795,109,1.6621
+open,medium,37,53,5,BFS,solved,80.0,72.0,1.11111,0,72,1324,1344,38,1.9587
+open,medium,37,53,5,DFS,solved,624.0,72.0,8.66667,0,504,1068,1405,393,2.865
+open,medium,37,53,5,IDS,solved,80.0,72.0,1.11111,0,72,261156,276004,60,486.2273
+open,medium,37,53,5,UCS,solved,72.0,72.0,1.0,1,72,1282,1302,41,2.5899
+open,medium,37,53,5,Greedy Best-First,solved,112.0,72.0,1.55556,0,86,132,210,78,0.2872
+open,medium,37,53,5,A*,solved,72.0,72.0,1.0,1,72,401,546,101,0.83
+open,medium,37,53,6,BFS,solved,70.0,56.0,1.25,0,50,1228,1251,40,1.3019
+open,medium,37,53,6,DFS,solved,600.0,56.0,10.71429,0,468,1032,1348,317,1.4153
+open,medium,37,53,6,IDS,solved,70.0,56.0,1.25,0,50,185214,197709,44,414.4604
+open,medium,37,53,6,UCS,solved,56.0,56.0,1.0,1,56,1233,1260,49,4.4347
+open,medium,37,53,6,Greedy Best-First,solved,74.0,56.0,1.32143,0,62,95,160,65,0.459
+open,medium,37,53,6,A*,solved,56.0,56.0,1.0,1,56,311,413,74,1.3263
+open,medium,37,53,7,BFS,solved,47.0,37.0,1.27027,0,37,768,798,34,1.7395
+open,medium,37,53,7,DFS,solved,649.0,37.0,17.54054,0,519,722,1052,330,3.4587
+open,medium,37,53,7,IDS,solved,47.0,37.0,1.27027,0,37,47446,52242,29,106.0957
+open,medium,37,53,7,UCS,solved,37.0,37.0,1.0,1,37,701,729,33,2.6138
+open,medium,37,53,7,Greedy Best-First,solved,51.0,37.0,1.37838,0,41,48,86,38,0.2298
+open,medium,37,53,7,A*,solved,37.0,37.0,1.0,1,37,123,184,60,0.5121
+open,medium,37,53,8,BFS,solved,95.0,73.0,1.30137,0,71,1473,1477,42,2.779
+open,medium,37,53,8,DFS,solved,199.0,73.0,2.72603,0,165,208,307,99,0.4998
+open,medium,37,53,8,IDS,solved,95.0,73.0,1.30137,0,71,498176,521878,50,983.757
+open,medium,37,53,8,UCS,solved,73.0,73.0,1.0,1,73,1466,1477,43,5.4879
+open,medium,37,53,8,Greedy Best-First,solved,107.0,73.0,1.46575,0,83,96,174,78,0.5207
+open,medium,37,53,8,A*,solved,73.0,73.0,1.0,1,73,239,383,142,1.2576
+open,medium,37,53,9,BFS,solved,101.0,73.0,1.38356,0,69,1434,1444,33,3.5654
+open,medium,37,53,9,DFS,solved,623.0,73.0,8.53425,0,503,1074,1411,389,3.3447
+open,medium,37,53,9,IDS,solved,101.0,73.0,1.38356,0,69,363854,382331,62,578.4944
+open,medium,37,53,9,UCS,solved,73.0,73.0,1.0,1,73,1439,1452,47,5.7048
+open,medium,37,53,9,Greedy Best-First,solved,91.0,73.0,1.24658,0,81,98,168,70,0.5383
+open,medium,37,53,9,A*,solved,73.0,73.0,1.0,1,73,879,1106,122,4.0893
+open,medium,37,53,10,BFS,solved,48.0,40.0,1.2,0,38,744,777,36,2.3073
+open,medium,37,53,10,DFS,solved,316.0,40.0,7.9,0,246,325,500,175,1.2536
+open,medium,37,53,10,IDS,solved,48.0,40.0,1.2,0,38,39511,43546,48,109.7633
+open,medium,37,53,10,UCS,solved,40.0,40.0,1.0,1,40,776,814,44,3.1165
+open,medium,37,53,10,Greedy Best-First,solved,62.0,40.0,1.55,0,48,79,129,49,0.4138
+open,medium,37,53,10,A*,solved,40.0,40.0,1.0,1,40,194,271,69,0.9399
+open,medium,37,53,11,BFS,solved,71.0,57.0,1.24561,0,57,1211,1236,37,3.2372
+open,medium,37,53,11,DFS,solved,259.0,57.0,4.54386,0,217,274,416,144,0.9538
+open,medium,37,53,11,IDS,solved,71.0,57.0,1.24561,0,57,181951,193521,59,338.3804
+open,medium,37,53,11,UCS,solved,57.0,57.0,1.0,1,57,1125,1163,43,3.03
+open,medium,37,53,11,Greedy Best-First,solved,91.0,57.0,1.59649,0,71,94,172,78,0.323
+open,medium,37,53,11,A*,solved,57.0,57.0,1.0,1,57,269,381,79,0.7823
+open,medium,37,53,12,BFS,solved,45.0,37.0,1.21622,0,33,797,839,44,1.0895
+open,medium,37,53,12,DFS,solved,83.0,37.0,2.24324,0,83,131,198,77,0.241
+open,medium,37,53,12,IDS,solved,45.0,37.0,1.21622,0,33,34669,38922,37,37.9411
+open,medium,37,53,12,UCS,solved,37.0,37.0,1.0,1,37,891,943,57,1.5237
+open,medium,37,53,12,Greedy Best-First,solved,41.0,37.0,1.10811,0,41,54,95,41,0.1255
+open,medium,37,53,12,A*,solved,37.0,37.0,1.0,1,37,200,294,71,0.4268
+open,medium,37,53,13,BFS,solved,79.0,59.0,1.33898,0,59,1380,1395,42,1.4969
+open,medium,37,53,13,DFS,solved,635.0,59.0,10.76271,0,517,770,1088,318,1.1037
+open,medium,37,53,13,IDS,solved,79.0,59.0,1.33898,0,59,257222,273442,41,444.6298
+open,medium,37,53,13,UCS,solved,59.0,59.0,1.0,1,59,1336,1368,51,3.2927
+open,medium,37,53,13,Greedy Best-First,solved,87.0,59.0,1.47458,0,65,90,169,79,0.2521
+open,medium,37,53,13,A*,solved,59.0,59.0,1.0,1,59,261,398,136,0.583
+open,medium,37,53,14,BFS,solved,61.0,53.0,1.15094,0,41,717,744,34,0.996
+open,medium,37,53,14,DFS,solved,457.0,53.0,8.62264,0,373,511,752,241,1.0726
+open,medium,37,53,14,IDS,solved,61.0,53.0,1.15094,0,41,49493,53906,46,119.0686
+open,medium,37,53,14,UCS,solved,53.0,53.0,1.0,1,53,966,1004,43,3.9858
+open,medium,37,53,14,Greedy Best-First,solved,59.0,53.0,1.11321,0,55,80,137,57,0.4457
+open,medium,37,53,14,A*,solved,53.0,53.0,1.0,1,53,474,592,90,2.1354
+open,medium,37,53,15,BFS,solved,41.0,41.0,1.0,1,41,1143,1179,47,2.4926
+open,medium,37,53,15,DFS,solved,785.0,41.0,19.14634,0,621,991,1382,395,3.283
+open,medium,37,53,15,IDS,solved,41.0,41.0,1.0,1,41,95787,104197,33,190.2083
+open,medium,37,53,15,UCS,solved,41.0,41.0,1.0,1,41,1045,1085,51,4.1382
+open,medium,37,53,15,Greedy Best-First,solved,43.0,41.0,1.04878,0,43,49,106,57,0.2896
+open,medium,37,53,15,A*,solved,41.0,41.0,1.0,1,41,61,127,66,0.3437
+open,medium,37,53,16,BFS,solved,53.0,49.0,1.08163,0,45,1440,1456,65,3.222
+open,medium,37,53,16,DFS,solved,135.0,49.0,2.7551,0,101,110,181,72,0.4398
+open,medium,37,53,16,IDS,solved,53.0,49.0,1.08163,0,45,134381,146534,38,277.2217
+open,medium,37,53,16,UCS,solved,49.0,49.0,1.0,1,45,1324,1363,70,4.1288
+open,medium,37,53,16,Greedy Best-First,solved,59.0,49.0,1.20408,0,53,66,118,52,0.2522
+open,medium,37,53,16,A*,solved,49.0,49.0,1.0,1,45,317,457,114,0.7861
+open,medium,37,53,17,BFS,solved,58.0,54.0,1.07407,0,46,1365,1391,56,1.4706
+open,medium,37,53,17,DFS,solved,134.0,54.0,2.48148,0,100,1410,1483,362,2.218
+open,medium,37,53,17,IDS,solved,58.0,54.0,1.07407,0,46,112246,122657,42,147.2831
+open,medium,37,53,17,UCS,solved,54.0,54.0,1.0,1,48,1373,1409,55,2.8934
+open,medium,37,53,17,Greedy Best-First,solved,56.0,54.0,1.03704,0,50,53,106,53,0.1835
+open,medium,37,53,17,A*,solved,54.0,54.0,1.0,1,48,108,163,54,0.2624
+open,medium,37,53,18,BFS,solved,68.0,48.0,1.41667,0,46,1071,1095,40,1.9575
+open,medium,37,53,18,DFS,solved,336.0,48.0,7.0,0,278,362,527,166,0.8981
+open,medium,37,53,18,IDS,solved,68.0,48.0,1.41667,0,46,112287,121262,37,176.8152
+open,medium,37,53,18,UCS,solved,48.0,48.0,1.0,1,48,1032,1066,42,1.7315
+open,medium,37,53,18,Greedy Best-First,solved,74.0,48.0,1.54167,0,52,64,124,60,0.1556
+open,medium,37,53,18,A*,solved,48.0,48.0,1.0,1,48,264,382,112,0.5726
+open,medium,37,53,19,BFS,solved,55.0,53.0,1.03774,0,51,1471,1481,55,2.5458
+open,medium,37,53,19,DFS,solved,629.0,53.0,11.86792,0,483,1008,1323,376,1.583
+open,medium,37,53,19,IDS,solved,55.0,53.0,1.03774,0,51,220667,236217,52,351.9333
+open,medium,37,53,19,UCS,solved,53.0,53.0,1.0,1,53,1418,1443,57,5.4436
+open,medium,37,53,19,Greedy Best-First,solved,75.0,53.0,1.41509,0,59,70,132,62,0.3118
+open,medium,37,53,19,A*,solved,53.0,53.0,1.0,1,53,211,296,74,0.7968
+open,medium,37,53,20,BFS,solved,47.0,33.0,1.42424,0,33,808,850,53,2.0224
+open,medium,37,53,20,DFS,solved,667.0,33.0,20.21212,0,533,1003,1355,363,2.9042
+open,medium,37,53,20,IDS,solved,47.0,33.0,1.42424,0,33,26971,30511,37,55.7074
+open,medium,37,53,20,UCS,solved,33.0,33.0,1.0,1,33,732,782,60,2.7057
+open,medium,37,53,20,Greedy Best-First,solved,57.0,33.0,1.72727,0,39,46,85,39,0.2434
+open,medium,37,53,20,A*,solved,33.0,33.0,1.0,1,33,108,179,71,0.6406
+open,medium,37,53,21,BFS,solved,41.0,41.0,1.0,1,41,1450,1467,67,3.7832
+open,medium,37,53,21,DFS,solved,717.0,41.0,17.4878,0,573,1046,1411,426,3.1358
+open,medium,37,53,21,IDS,solved,41.0,41.0,1.0,1,41,117118,128305,37,187.0598
+open,medium,37,53,21,UCS,solved,41.0,41.0,1.0,1,41,1383,1410,76,2.7334
+open,medium,37,53,21,Greedy Best-First,solved,55.0,41.0,1.34146,0,55,76,126,50,0.1716
+open,medium,37,53,21,A*,solved,41.0,41.0,1.0,1,41,165,217,45,0.3167
+open,medium,37,53,22,BFS,solved,48.0,40.0,1.2,0,40,716,741,32,1.0002
+open,medium,37,53,22,DFS,solved,48.0,40.0,1.2,0,40,43,87,44,0.0918
+open,medium,37,53,22,IDS,solved,48.0,40.0,1.2,0,40,46354,50596,44,112.9667
+open,medium,37,53,22,UCS,solved,40.0,40.0,1.0,1,40,672,701,31,2.7567
+open,medium,37,53,22,Greedy Best-First,solved,48.0,40.0,1.2,0,48,55,108,53,0.2864
+open,medium,37,53,22,A*,solved,40.0,40.0,1.0,1,40,104,178,69,0.4935
+open,medium,37,53,23,BFS,solved,47.0,39.0,1.20513,0,39,788,824,37,1.9886
+open,medium,37,53,23,DFS,solved,653.0,39.0,16.74359,0,531,1098,1431,397,2.9711
+open,medium,37,53,23,IDS,solved,47.0,39.0,1.20513,0,39,56301,61656,35,130.1163
+open,medium,37,53,23,UCS,solved,39.0,39.0,1.0,1,39,676,715,37,2.3383
+open,medium,37,53,23,Greedy Best-First,solved,45.0,39.0,1.15385,0,45,55,96,41,0.2678
+open,medium,37,53,23,A*,solved,39.0,39.0,1.0,1,39,163,222,48,0.6934
+open,medium,37,53,24,BFS,solved,71.0,53.0,1.33962,0,45,1218,1243,41,3.0023
+open,medium,37,53,24,DFS,solved,701.0,53.0,13.22642,0,559,939,1293,382,2.6745
+open,medium,37,53,24,IDS,solved,71.0,53.0,1.33962,0,45,126722,137117,36,201.3452
+open,medium,37,53,24,UCS,solved,53.0,53.0,1.0,1,49,1327,1356,55,2.196
+open,medium,37,53,24,Greedy Best-First,solved,89.0,53.0,1.67925,0,49,50,107,57,0.1401
+open,medium,37,53,24,A*,solved,53.0,53.0,1.0,1,49,292,403,100,0.6698
+open,large,58,80,0,BFS,solved,85.0,85.0,1.0,1,85,2889,2926,53,20.571
+open,large,58,80,0,DFS,solved,1031.0,85.0,12.12941,0,873,1253,1833,581,9.6286
+open,large,58,80,0,IDS,limit reached,,85.0,,0,,1000000,1044154,79,1380.3885
+open,large,58,80,0,UCS,solved,85.0,85.0,1.0,1,85,2813,2867,59,4.5768
+open,large,58,80,0,Greedy Best-First,solved,85.0,85.0,1.0,1,85,92,182,90,0.2336
+open,large,58,80,0,A*,solved,85.0,85.0,1.0,1,85,92,182,90,0.2268
+open,large,58,80,1,BFS,solved,52.0,52.0,1.0,1,52,970,1008,39,1.0053
+open,large,58,80,1,DFS,solved,1434.0,52.0,27.57692,0,1172,2081,2880,864,3.0534
+open,large,58,80,1,IDS,solved,52.0,52.0,1.0,1,52,77177,83993,66,79.233
+open,large,58,80,1,UCS,solved,52.0,52.0,1.0,1,52,940,981,46,1.5073
+open,large,58,80,1,Greedy Best-First,solved,72.0,52.0,1.38462,0,56,63,123,60,0.1517
+open,large,58,80,1,A*,solved,52.0,52.0,1.0,1,52,204,341,116,0.4605
+open,large,58,80,2,BFS,solved,97.0,71.0,1.3662,0,65,2673,2729,67,2.8823
+open,large,58,80,2,DFS,solved,1397.0,71.0,19.67606,0,1149,2097,2862,795,2.9468
+open,large,58,80,2,IDS,solved,97.0,71.0,1.3662,0,65,573368,606357,50,898.0828
+open,large,58,80,2,UCS,solved,71.0,71.0,1.0,1,67,2648,2730,91,4.6572
+open,large,58,80,2,Greedy Best-First,solved,103.0,71.0,1.4507,0,77,89,159,70,0.3042
+open,large,58,80,2,A*,solved,71.0,71.0,1.0,1,67,363,523,109,0.9187
+open,large,58,80,3,BFS,solved,73.0,61.0,1.19672,0,61,3105,3152,94,6.7133
+open,large,58,80,3,DFS,solved,273.0,61.0,4.47541,0,235,3338,3518,867,8.4675
+open,large,58,80,3,IDS,solved,73.0,61.0,1.19672,0,61,500106,534339,55,599.052
+open,large,58,80,3,UCS,solved,61.0,61.0,1.0,1,61,3069,3136,108,5.075
+open,large,58,80,3,Greedy Best-First,solved,91.0,61.0,1.4918,0,67,73,146,73,0.1875
+open,large,58,80,3,A*,solved,61.0,61.0,1.0,1,61,109,187,78,0.2538
+open,large,58,80,4,BFS,solved,62.0,50.0,1.24,0,50,2628,2697,101,2.7729
+open,large,58,80,4,DFS,solved,236.0,50.0,4.72,0,198,258,403,145,0.378
+open,large,58,80,4,IDS,solved,62.0,50.0,1.24,0,50,243896,265269,45,250.6405
+open,large,58,80,4,UCS,solved,50.0,50.0,1.0,1,50,2543,2637,115,4.2059
+open,large,58,80,4,Greedy Best-First,solved,64.0,50.0,1.28,0,52,60,108,48,0.1433
+open,large,58,80,4,A*,solved,50.0,50.0,1.0,1,50,62,112,49,0.145
+open,large,58,80,5,BFS,solved,54.0,54.0,1.0,1,54,1510,1552,50,1.6543
+open,large,58,80,5,DFS,solved,786.0,54.0,14.55556,0,648,897,1350,454,1.4724
+open,large,58,80,5,IDS,solved,54.0,54.0,1.0,1,54,171949,185312,61,190.982
+open,large,58,80,5,UCS,solved,54.0,54.0,1.0,1,54,1475,1518,62,4.4378
+open,large,58,80,5,Greedy Best-First,solved,70.0,54.0,1.2963,0,56,61,128,67,0.2928
+open,large,58,80,5,A*,solved,54.0,54.0,1.0,1,54,152,238,78,0.6055
+open,large,58,80,6,BFS,solved,69.0,59.0,1.16949,0,57,2389,2458,81,4.6829
+open,large,58,80,6,DFS,solved,1223.0,59.0,20.72881,0,995,1425,2080,655,3.3648
+open,large,58,80,6,IDS,solved,69.0,59.0,1.16949,0,57,304729,326924,43,352.35
+open,large,58,80,6,UCS,solved,59.0,59.0,1.0,1,59,2446,2534,106,8.5771
+open,large,58,80,6,Greedy Best-First,solved,69.0,59.0,1.16949,0,61,61,129,68,0.3265
+open,large,58,80,6,A*,solved,59.0,59.0,1.0,1,59,224,344,120,0.9724
+open,large,58,80,7,BFS,solved,120.0,108.0,1.11111,0,104,3503,3511,59,6.0561
+open,large,58,80,7,DFS,solved,204.0,108.0,1.88889,0,186,3425,3553,864,6.952
+open,large,58,80,7,IDS,limit reached,,108.0,,0,,1000000,1045384,69,1205.8457
+open,large,58,80,7,UCS,solved,108.0,108.0,1.0,1,108,3503,3526,62,12.478
+open,large,58,80,7,Greedy Best-First,solved,148.0,108.0,1.37037,0,114,128,265,137,0.9234
+open,large,58,80,7,A*,solved,108.0,108.0,1.0,1,108,152,293,141,0.7518
+open,large,58,80,8,BFS,solved,88.0,76.0,1.15789,0,76,3428,3442,78,5.9687
+open,large,58,80,8,DFS,solved,1382.0,76.0,18.18421,0,1128,1622,2389,767,4.0441
+open,large,58,80,8,IDS,limit reached,,76.0,,0,,1000000,1051190,70,1244.8357
+open,large,58,80,8,UCS,solved,76.0,76.0,1.0,1,76,3424,3458,89,5.4744
+open,large,58,80,8,Greedy Best-First,solved,86.0,76.0,1.13158,0,82,98,194,96,0.2393
+open,large,58,80,8,A*,solved,76.0,76.0,1.0,1,76,383,604,219,0.8328
+open,large,58,80,9,BFS,solved,68.0,68.0,1.0,1,68,2356,2399,57,2.5422
+open,large,58,80,9,DFS,solved,1120.0,68.0,16.47059,0,906,1434,2040,606,2.0192
+open,large,58,80,9,IDS,solved,68.0,68.0,1.0,1,68,624364,656628,62,647.7402
+open,large,58,80,9,UCS,solved,68.0,68.0,1.0,1,68,2321,2370,71,6.1951
+open,large,58,80,9,Greedy Best-First,solved,76.0,68.0,1.11765,0,76,86,175,89,0.4054
+open,large,58,80,9,A*,solved,68.0,68.0,1.0,1,68,400,565,119,1.5646
