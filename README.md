@@ -106,10 +106,10 @@ report for the full discussion. Main findings of the included run:
 
 | Member | Roll number | Main responsibility |
 |---|---|---|
-| _Name_ | _Roll no._ | Module 1 – search algorithms, warehouse model |
-| _Name_ | _Roll no._ | Module 2 – local search and exact sequencing |
-| _Name_ | _Roll no._ | Module 3 – CSP model and solvers |
-| _Name_ | _Roll no._ | Dashboard, benchmarks, testing and report |
+| K V ACHUTHANANDA KUMAR | EC25B1092 | Module 1 – search algorithms, warehouse model |
+| YUGAN JEEVA K E | EC25B1096 | Module 2 – local search and exact sequencing |
+| V M R VIJAY RUPAG | EC25B1118 | Module 3 – CSP model and solvers |
+| MUKESH NAIK | ME25B2006 | Dashboard, benchmarks, testing and report |
 
 ## Credits
 
